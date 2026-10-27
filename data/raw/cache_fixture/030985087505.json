@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Derma e Thickening Shampoo Mint & Herbal 10 Oz",
+ "offers": [
+  {
+   "store_raw": "Target",
+   "price_raw": "$18.36",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/030985087505"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$18.15",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/030985087505"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$21.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/030985087505"
+  }
+ ],
+ "http_status": 200,
+ "upc": "030985087505",
+ "source_url": "fixture://030985087505",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

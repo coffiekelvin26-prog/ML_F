@@ -1,0 +1,117 @@
+{
+ "title": "Now Foods Inositol Powder Vegetarian 4 oz Powder",
+ "brand": "NOW",
+ "offers": [
+  {
+   "store_raw": "A1Supplements.com",
+   "price_raw": "11.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2r2x2u21323e464&tid=1&seq=1793093583&plt=76f355c098005262e48490b293e30f90"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "25.11",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0.01",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p21323v213c494z2&tid=1&seq=1793093583&plt=ed7ad2741372ed958cbaad6adb09e376"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "12.9",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s2x2z21323c474&tid=1&seq=1793093583&plt=e9f2aee51d7dd2b460af65a4a43b4343"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "18.18",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p223x223238484&tid=1&seq=1793093583&plt=c05ac87620c6a350517406ca5cda40eb"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "11.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o213132323f4b4&tid=1&seq=1793093583&plt=affa474efb5ea43e5cd5afc570fb188c"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "9.48",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213x243z27454&tid=1&seq=1793093583&plt=0dce33f6f8660d67738de146ded09cc8"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "15.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2v203v223x26484y2&tid=1&seq=1793093583&plt=bdd63742232c38be4291564b7b571f44"
+  },
+  {
+   "store_raw": "iHealthTree.com Health Store",
+   "price_raw": "17.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2t223z223x2a4a4&tid=1&seq=1793093583&plt=1ff145973ef8221b811e1892dc2f4b34"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "11.03",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "1.23",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o243x2v24374a4t2&tid=1&seq=1793093583&plt=98702910c8a53ff79e43e236459d3126"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "19.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23x26303w2239464v2&tid=1&seq=1793093583&plt=bf5ca32398cbdf0340e72e44e6e7e615"
+  },
+  {
+   "store_raw": "Professional Supplement Center",
+   "price_raw": "12.59",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x243u2w243e494y2&tid=1&seq=1793093583&plt=ad2ef95507345559b7520c3d2069c0d8"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "10.09",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s233t2v2039474y2&tid=1&seq=1793093583&plt=908fc5cbad83e26ba3d2d99152b6c6b7"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "12.48",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2z233a444y2&tid=1&seq=1793093583&plt=bdc3c1eb1b7a96b64dd4df38fea9ef0a"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=733739005274",
+ "lookup_status": "ok_offers",
+ "upc": "733739005274",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:33:02+00:00"
+}

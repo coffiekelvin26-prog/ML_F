@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Maya Kaimal Everyday Chana Ccnt Kale 10 Oz(Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$42.50",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/858034006303"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$35.65",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/858034006303"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$38.33",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/858034006303"
+  }
+ ],
+ "http_status": 200,
+ "upc": "858034006303",
+ "source_url": "fixture://858034006303",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

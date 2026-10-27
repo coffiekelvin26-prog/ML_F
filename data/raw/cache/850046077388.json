@@ -1,0 +1,29 @@
+{
+ "title": "Naturverse Milk Thistle Powder Capsules Standardized 180 VegCaps",
+ "brand": "Naturverse",
+ "offers": [
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "35.51",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13x213t2w223e474v2&tid=1&seq=1793093913&plt=5274e62b0341ea5d736cfb97650839a2"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "21.5",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2b464z2x2&tid=1&seq=1793093913&plt=afe67bb625fd486713fe9bf4fd5f54c9"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=850046077388",
+ "lookup_status": "ok_offers",
+ "upc": "850046077388",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:38:32+00:00"
+}

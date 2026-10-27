@@ -1,0 +1,109 @@
+{
+ "title": "Turmeric and Ginger 90 v-caps (extractacaps)",
+ "brand": "Nature s Answer",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "25.4",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2230333139464w2&tid=1&seq=1793093264&plt=e339539d5162c477f000fa5a41cfb83b"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "27.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::11.64 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o243v233538494&tid=1&seq=1793093264&plt=4dbc640bf38c249e913b003422cc61a6"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "18.56",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2r213x2333374a4&tid=1&seq=1793093264&plt=563a46fa3a09a1383bc82fb7c6e16a83"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "32.32",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p22323z243d4c4&tid=1&seq=1793093264&plt=fd0f0178700c9777e65d69aa0e6983b2"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "26.25",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213z2x2y2a464&tid=1&seq=1793093264&plt=61b0f39dbaae58b7dfd4c4ac57c24c60"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "26.24",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2w203z21343a4d4x2&tid=1&seq=1793093264&plt=4c7f20ac7e87f1644708d9b5e40d6fdd"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "21.39",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o243x2v203f454u2&tid=1&seq=1793093264&plt=45df92d73fc53ef07142e0da821fd2cd"
+  },
+  {
+   "store_raw": "Professional Supplement Center",
+   "price_raw": "29.74",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o243u2134374a4r2&tid=1&seq=1793093264&plt=271ebc5b9e22b887602c852661e23354"
+  },
+  {
+   "store_raw": "Newegg Business",
+   "price_raw": "24.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "10.00",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2x2z2031313b4d4r2&tid=1&seq=1793093264&plt=fea8bb1c86ea1b5312fb5d0dd45d7381"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "35.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w24323x2x2e474z2&tid=1&seq=1793093264&plt=52aab47876a894c593c5034f7bb39842"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "28.33",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z21333c4a4v2&tid=1&seq=1793093264&plt=9eedd83114cd3fd176e8bb967a8fcb77"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "26.24",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2y2337494v2&tid=1&seq=1793093264&plt=31405a4dab788e546974915ecbfcc498"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=083000265945",
+ "lookup_status": "ok_offers",
+ "upc": "083000265945",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:27:43+00:00"
+}

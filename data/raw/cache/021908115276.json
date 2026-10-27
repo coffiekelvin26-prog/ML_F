@@ -1,0 +1,53 @@
+{
+ "title": "Larabar Lemon Bar  Gluten Free Vegan Fruit & Nut Bar  1.6 oz Bars  6 Ct",
+ "brand": "LARABAR",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "14.12",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.40 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03w2632313y26494u2&tid=1&seq=1793092563&plt=3e52e1d4116feca8b7b5044cf6b56955"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "11.5",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03o203t2z223b4a4t2&tid=1&seq=1793092563&plt=ef63a018796e3ed571ed0d03a3baac92"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "7.29",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q24303433384d4v2&tid=1&seq=1793092563&plt=b659bf19222c81a60d431e90fa38fee7"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "10.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w213x28484t2&tid=1&seq=1793092563&plt=89aa9231e2b60cc7b15be6f626899e7d"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "135.56",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b474s223&tid=1&seq=1793092563&plt=fcea2797ff0c296d7501304f5f152d5f"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=021908115276",
+ "lookup_status": "ok_offers",
+ "upc": "021908115276",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:16:02+00:00"
+}

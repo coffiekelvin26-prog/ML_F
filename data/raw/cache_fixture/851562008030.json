@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Nature Nate's Almonds Lemon Bliss 3.5 Oz(Case Of 10)",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$75.11",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/851562008030"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$86.65",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/851562008030"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$83.31",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/851562008030"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$72.67",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/851562008030"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$77.77",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/851562008030"
+  }
+ ],
+ "http_status": 200,
+ "upc": "851562008030",
+ "source_url": "fixture://851562008030",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

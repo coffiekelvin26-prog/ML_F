@@ -1,0 +1,101 @@
+{
+ "title": "Solaray Monolaurin 500 mg Immune System Support | From Coconuts | Helps Maintain Healthy Gut Flora | 60CT",
+ "brand": "Solaray",
+ "offers": [
+  {
+   "store_raw": "Total Nutrition",
+   "price_raw": "12.47",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2u2z213v233e494&tid=1&seq=1793093232&plt=15d9b4e15d7f44f009564f1a4703f710"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "9.67",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.95",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w2y213z2y26474w2&tid=1&seq=1793093232&plt=ae6eab2f63bcd097900f4eeed0bc5bb5"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "16.41",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::7.00 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03o2x2x243x284b4t2&tid=1&seq=1793093232&plt=f2a9bdf7dcf16e339498118a566024c6"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "9.83",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p223032363e4c4&tid=1&seq=1793093232&plt=29d9275c68f7814bd45837674d6b6148"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "14.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2v2w243c474q2&tid=1&seq=1793093232&plt=f5182577d6a1d73a68d0fc9261f1d2de"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "14.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2t2y2z21353f464t2&tid=1&seq=1793093232&plt=a9bfbe43cffb830671ba27928bdc333f"
+  },
+  {
+   "store_raw": "WalMart Canada",
+   "price_raw": "37.99",
+   "currency_raw": "CAD",
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2031323x2a484q223&tid=1&seq=1793093232&plt=1911389b05a3d537dd1c5cf106aa274e"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "19.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x213w2437444x223&tid=1&seq=1793093232&plt=b1f7f2ed633ddd256967b95fd4533a1f"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "10.02",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s233t2v233b464z2&tid=1&seq=1793093232&plt=e66efe9d3ccf8f9e352e266c1484139f"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "41.75",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:0.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2z2v2z25384c4v2&tid=1&seq=1793093232&plt=d1cbe8baf2da14f590f4748e63092878"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "15.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2p223v20303d4d4y2&tid=1&seq=1793093232&plt=279e67c5e0a3abb8b92a1f898f44c741"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=076280627541",
+ "lookup_status": "ok_offers",
+ "upc": "076280627541",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:27:11+00:00"
+}

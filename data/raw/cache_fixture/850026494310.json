@@ -1,0 +1,59 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Vital Proteins Collagen Peptides Chocolate 13.5 Oz",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$10.48",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/850026494310"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$9.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/850026494310"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$10.12",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/850026494310"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$11.24",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/850026494310"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$8.89",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/850026494310"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$9.88",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/850026494310"
+  }
+ ],
+ "http_status": 200,
+ "upc": "850026494310",
+ "source_url": "fixture://850026494310",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

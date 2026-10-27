@@ -1,0 +1,45 @@
+{
+ "title": "OG2 MK CHANA CHCKP KALE ( 6 X 10 OZ )",
+ "brand": "Maya Kaimal",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "30.14",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::12.98 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2x233y2y263f4b4v2&tid=1&seq=1793094034&plt=9d452f02a5b47d7a932955f88f662be5"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "23.28",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z2z253e444y2&tid=1&seq=1793094034&plt=f144c424de141dfd444feb38eabb7a80"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "21.2",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "7.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13v263032363c494z2&tid=1&seq=1793094034&plt=c08e5f7931bf5be65dacd5072304400e"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "43.31",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d474w213&tid=1&seq=1793094034&plt=fe95552ead1b27717898cffab527243d"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=858034006303",
+ "lookup_status": "ok_offers",
+ "upc": "858034006303",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:40:33+00:00"
+}

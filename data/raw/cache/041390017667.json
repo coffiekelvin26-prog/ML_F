@@ -1,0 +1,29 @@
+{
+ "title": "2304409 10 fl oz Sesame Oil - Pack of 12",
+ "brand": "Kikkoman",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "89.32",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::14.05 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2y2132363c4c4y2x2&tid=1&seq=1793093165&plt=63aa2425fdfda7c35f80dd9904147c03"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "144",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b494w213&tid=1&seq=1793093165&plt=be7490240a79cd0ecd16189175b91e0f"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=041390017667",
+ "lookup_status": "ok_offers",
+ "upc": "041390017667",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:26:04+00:00"
+}

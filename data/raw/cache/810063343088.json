@@ -1,0 +1,45 @@
+{
+ "title": "Death Wish Coffee  Organic and Fair Trade  Espresso Roast  Ground Coffee  9oz",
+ "brand": "Death Wish Coffee",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "111",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::10.27 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23s2y2y243x294b4q2&tid=1&seq=1793093726&plt=ac0c747bde16b1120ef5bd25e16eaa41"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "10.44",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13v263031353b4a4u2&tid=1&seq=1793093726&plt=f2345e45b5da323cd45596efd9aa2a2a"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "11.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13s2331313637444z2&tid=1&seq=1793093726&plt=819b895b01229f454816ce55e7916d2a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "174.98",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b494s223&tid=1&seq=1793093726&plt=0f9a1e446960cee5f6ae657defe4ca54"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=810063343088",
+ "lookup_status": "ok_offers",
+ "upc": "810063343088",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:35:25+00:00"
+}

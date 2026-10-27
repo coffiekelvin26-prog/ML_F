@@ -1,0 +1,37 @@
+{
+ "title": "Tasty Bite Madras Lentil 3 Bean  Organic-10 oz",
+ "brand": "Tasty Bite",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "31.16",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::36.05 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03x253v203z264c4q2&tid=1&seq=1793093649&plt=e0328024b70457b6cc6dd7401b2a8902"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "6.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03x263231363d4c4z2&tid=1&seq=1793093649&plt=881297eb0c46ebd0e94d41b6780a28ad"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "48.55",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2f444y2y2&tid=1&seq=1793093649&plt=27e69380a3aba1cb9057bb7aa9ff8fc7"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=782733000396",
+ "lookup_status": "ok_offers",
+ "upc": "782733000396",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:34:08+00:00"
+}

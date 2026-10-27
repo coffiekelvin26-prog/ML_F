@@ -1,0 +1,29 @@
+{
+ "title": "Naturverse Mushroom Immune Powder Capsules 90 VegCaps",
+ "brand": "Naturverse",
+ "offers": [
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "30.22",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13x213t2w2236464t2&tid=1&seq=1793093902&plt=ebf8c9a1c019916edf5141fa04b37aba"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "16.88",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2b464z2u2&tid=1&seq=1793093902&plt=1201f3b8479ff47c06fe0f01a90e2dfc"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=850046077234",
+ "lookup_status": "ok_offers",
+ "upc": "850046077234",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:38:21+00:00"
+}

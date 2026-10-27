@@ -1,0 +1,37 @@
+{
+ "title": "Brain Octane Premium C8 MCT Oil Single Serve Packets from Non-GMO Coconuts, Flavorless, 14g MCTs, Bulletproof Keto Supplement, Sustained Energy, Appetite Control, Physical Energy, Non-GMO, Vegan (B076N6XLQ4)",
+ "brand": "Bulletproof",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "16.84",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.68 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t213233353c444q2&tid=1&seq=1793093792&plt=a7cff2e6078f2d129289946e9397e3ef"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "14.62",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2v26303w2z2c494v2&tid=1&seq=1793093792&plt=1e3677337891e1eb6c2cbf29063765c1"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "18.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2p2x2x2y2z29494w2&tid=1&seq=1793093792&plt=658999193a86a532480fd6c867c94e78"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=815709022716",
+ "lookup_status": "ok_offers",
+ "upc": "815709022716",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:36:31+00:00"
+}

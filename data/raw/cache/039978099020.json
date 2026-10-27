@@ -1,0 +1,53 @@
+{
+ "title": "PEANUT BUTTER BANANA & OATS BOB'S BETTER BAR, PEANUT BUTTER BANANA & OATS",
+ "brand": "Bob s Red Mill",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "1.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.49 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2o2z2x203x2b4a4v2&tid=1&seq=1793093154&plt=19ba2709a63378cad1c2bf52761bb647"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "22.57",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.94 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x243134363f474y2&tid=1&seq=1793093154&plt=1353e15575530c1300b215bc39875267"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "17.87",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z2z263d4a4w2&tid=1&seq=1793093154&plt=22ac0ed4bc15a81850ceaef29fa87cb2"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "29.81",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2v223z2x213c464z2&tid=1&seq=1793093154&plt=dab7591ed54db723914170fedd4d9714"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "28.58",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d454s2v2&tid=1&seq=1793093154&plt=fb55ec0f1c0689f29f547f113b60f4e3"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=039978099020",
+ "lookup_status": "ok_offers",
+ "upc": "039978099020",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:25:53+00:00"
+}

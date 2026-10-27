@@ -1,0 +1,53 @@
+{
+ "title": "CRACKED BLACK PEPPER ALMOND FLOUR CRACKERS",
+ "brand": "Simple Mills",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "33.36",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "7.51",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2u233u2y2x2d4d4y2&tid=1&seq=1793094012&plt=d8fc27a0462eccbb4dc2ecbd6fb35933"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "58.36",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2o203133353f444v2&tid=1&seq=1793094012&plt=a57f9d88e210200c82dc826b16e83347"
+  },
+  {
+   "store_raw": "WalMart Canada",
+   "price_raw": "20.99",
+   "currency_raw": "CAD",
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o203v2z2x2b474t223&tid=1&seq=1793094012&plt=6bf89489275b4d0d0bca576948718aad"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "36.87",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w263w2z2036494y2&tid=1&seq=1793094012&plt=fb346923280669dada8b7538a7ce61cd"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "47.67",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2c4b4t2u2&tid=1&seq=1793094012&plt=b2ae86baa5ebcb3c04e5d6e2aa0b3755"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=856069005308",
+ "lookup_status": "ok_offers",
+ "upc": "856069005308",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:40:11+00:00"
+}

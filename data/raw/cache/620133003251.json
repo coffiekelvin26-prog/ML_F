@@ -1,0 +1,101 @@
+{
+ "title": "KINNIKINNICK FOODS, WAFERS, VANILLA",
+ "brand": "Kinnikinnick Foods",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "10.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w2y213x2y27454s2&tid=1&seq=1793093451&plt=18966529075a4b136197ae7f4a40c12b"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "26.21",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::8.43 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2w2z21333437464w2&tid=1&seq=1793093451&plt=312461fb9001b6c78d1206bd688bbd26"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "24.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2s2y2x22333f444v2&tid=1&seq=1793093451&plt=730329128c7ad26ebac5db2dd20f7d86"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u21323x2y2b474t2&tid=1&seq=1793093451&plt=f24293e586e8bb3ae34fdc15fced7a09"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "23.09",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2p233w2v2y294d4r2&tid=1&seq=1793093451&plt=0783e7b6adcd580d389b79f5c3428efc"
+  },
+  {
+   "store_raw": "Pricefalls.com",
+   "price_raw": "28.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q263z203z29484v2&tid=1&seq=1793093451&plt=24e42122b66ebc77494ed1146e1dca89"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "4.21",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2t203v2z263e444t2&tid=1&seq=1793093451&plt=b6ff0eadaa63f5fa8a38a8ab6f7c3b80"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "26.78",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w233z20353a454w2&tid=1&seq=1793093451&plt=e81dc4a96b8d2bb76e7b276739f6fad8"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "38.57",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z223x2d4a4q2&tid=1&seq=1793093451&plt=adc8a4a7e8706fa7ec3803990ec3ac66"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "25.64",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:15.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2z2x20313e4d4y2&tid=1&seq=1793093451&plt=9a6c03b69928b70ffbb0f3d3f6ecb38a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "31.2",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2c474v2y2&tid=1&seq=1793093451&plt=604a7e929f80510ba2e84925f8a73b52"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=620133003251",
+ "lookup_status": "ok_offers",
+ "upc": "620133003251",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:30:50+00:00"
+}

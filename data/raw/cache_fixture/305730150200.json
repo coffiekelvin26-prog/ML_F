@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Advil Ibuprofen Pain Reliever Fever Reducer Coated 200 Mg",
+ "offers": [
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$9.31",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/305730150200"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$8.51",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/305730150200"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a35.45",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "305730150200",
+ "source_url": "fixture://305730150200",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

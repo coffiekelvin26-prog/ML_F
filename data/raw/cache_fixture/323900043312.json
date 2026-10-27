@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Vicks Dayquil Daytime Severe Cold & Flu Super C And Vitamin C 1000 Mg",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$11.04",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/323900043312"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$10.54",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/323900043312"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$11.38",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/323900043312"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$10.67",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/323900043312"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$11.29",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/323900043312"
+  }
+ ],
+ "http_status": 200,
+ "upc": "323900043312",
+ "source_url": "fixture://323900043312",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,45 @@
+{
+ "title": "Boiron SleepCalm Kids Liquid Dose Melatonin-Free  Homeopathic Medicine for Sleep Relief  Calms Restless Sleep  15 Liquid Doses",
+ "brand": "Boiron",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "10.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w2431384c4x2&tid=1&seq=1793093341&plt=4d40e2feda9c99b59fd66bb6f04380f4"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "14.23",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::6.26 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s2z2u213638444s2&tid=1&seq=1793093341&plt=bc245880cda70d07c963a652660f3c53"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "10.58",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q263t21343f464q2&tid=1&seq=1793093341&plt=ff8f0b027cc7c3ba4c0fc4b8464608ab"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "10.58",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z29474u203&tid=1&seq=1793093341&plt=1a5ea9588f57f017adf8fad73558c09f"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=306969309094",
+ "lookup_status": "ok_offers",
+ "upc": "306969309094",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:29:00+00:00"
+}

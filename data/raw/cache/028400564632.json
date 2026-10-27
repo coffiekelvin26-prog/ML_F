@@ -1,0 +1,77 @@
+{
+ "title": "Stacy\u2019s No Artificial Colors or Flavors Sea Salt Pita Chips Bag  7.33 oz",
+ "brand": "Stacy s",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "4.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x253t21333b464y2&tid=1&seq=1793092569&plt=f46cabfa62e875921640c8b806573121"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "18.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2q22313v24394d4s2&tid=1&seq=1793092569&plt=1372a1553c822e486dffe21c1963667b"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "32.51",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z203x2e484s2&tid=1&seq=1793092569&plt=42b307f3939042da99eb3e9deb584c1b"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "5.5",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "4.98",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2s243x233z2c4d4w2&tid=1&seq=1793092569&plt=a988736eb8cb828d17396fd8193a47c1"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "2.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2s26313x21384b4z2&tid=1&seq=1793092569&plt=df668f41ee5bffa341be39d8ed97866a"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "45.68",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.95 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2p253y2231374b4w2&tid=1&seq=1793092569&plt=71d8a1c266aaee6c5133f19f30612a35"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "17.06",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w23323x263f484z2&tid=1&seq=1793092569&plt=ed38730554556248191e92b7dbdb07ca"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "58.69",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2c494s2x2&tid=1&seq=1793092569&plt=48d0cb8e4f69ff69c60ee1b65d39ed94"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=028400564632",
+ "lookup_status": "ok_offers",
+ "upc": "028400564632",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:16:08+00:00"
+}

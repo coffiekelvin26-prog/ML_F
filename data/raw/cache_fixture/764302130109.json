@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Nubian Heritage Honey And Black Seed Body Wash 13 Oz",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$16.48",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/764302130109"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$13.11",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/764302130109"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$15.65",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/764302130109"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a39.17",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "764302130109",
+ "source_url": "fixture://764302130109",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "title": "Unite, Baklava Protein Bar, 1.59 Oz (Case Of 12)",
+ "brand": "Unite",
+ "offers": [
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "55.42",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b4b4r223&tid=1&seq=1793094056&plt=b95e227f7b6a410cbdbf8934e0bf9df5"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=858872007692",
+ "lookup_status": "ok_offers",
+ "upc": "858872007692",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:40:55+00:00"
+}

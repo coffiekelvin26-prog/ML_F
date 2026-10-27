@@ -1,0 +1,69 @@
+{
+ "title": "COUNTRY CHOICE, OATS,OVEN TOASTED, QUICK",
+ "brand": "Nature's Path",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "12.04",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::6.69 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13r25323w2x2d4b4z2&tid=1&seq=1793093572&plt=858b141e127a21a52a2ccc45525c3dd7"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "1352.7",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2x203y243x2d4c4&tid=1&seq=1793093572&plt=2597035aab95a44e5b8baabb07e6173f"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "32.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2u2y2x213638474v2&tid=1&seq=1793093572&plt=24af9864f17300452313cd7f45fbd35b"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "34.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23t243034323a474q2&tid=1&seq=1793093572&plt=983871c9e2bdce84385e0d0c7d855b59"
+  },
+  {
+   "store_raw": "Pricefalls.com",
+   "price_raw": "56.54",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q263z243x294c4s2&tid=1&seq=1793093572&plt=cb25b98c1661a460d28ed5aee42d37da"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "3.84",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s223z24353e484s2&tid=1&seq=1793093572&plt=2c6be22eb8ed3252403d539aafde54dc"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "42.98",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2b4a4v203&tid=1&seq=1793093572&plt=682d96b544da1d19945cfd721c126fb9"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=729906119448",
+ "lookup_status": "ok_offers",
+ "upc": "729906119448",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:32:51+00:00"
+}

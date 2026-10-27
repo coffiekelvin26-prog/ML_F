@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "The Honest Company Conditioning Detangler Spray Refresh Citrus Vanilla 4 Oz",
+ "offers": [
+  {
+   "store_raw": "eBay",
+   "price_raw": "$10.84",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/817810012198"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$11.25",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/817810012198"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$11.08",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/817810012198"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a37.13",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "817810012198",
+ "source_url": "fixture://817810012198",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

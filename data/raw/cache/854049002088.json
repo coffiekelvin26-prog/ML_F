@@ -1,0 +1,109 @@
+{
+ "title": "Acure Brightening Day Cream - 1.7 fl oz",
+ "brand": "Acure",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "18.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.49",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q203x20363c4a4&tid=1&seq=1793093990&plt=b8a1071d6d3eeeb0b311cce3dbea78cc"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "35.7",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0.01",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2v203w2w253d4d4&tid=1&seq=1793093990&plt=735092a4fb236a979f04fb484c8bd04a"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "19.23",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::12.98 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2s243x2x22384c4r2&tid=1&seq=1793093990&plt=c4eda5ade707b82744401a59e886d252"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "17.09",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q223t2335394c4&tid=1&seq=1793093990&plt=215243d02bd2e1f78463a5cc208c3249"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "14.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2t2x2230313b484&tid=1&seq=1793093990&plt=85bb7c69546520a7757de3b810ba2447"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "16.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o213v2y2239474&tid=1&seq=1793093990&plt=c75158ffc7bbac73ed147b02f15b2a1b"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "13.28",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2v2w263a444s2&tid=1&seq=1793093990&plt=4abec5e75dfb24dd7beaa1f893b58a4d"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "12.74",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2t2y2x2y2439454t2&tid=1&seq=1793093990&plt=e739d80e3f1c7b1b9ccacc68bc977143"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "19.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o223z22363e4c4s2&tid=1&seq=1793093990&plt=ebbb2a780bc7241bc6625c1e4383636d"
+  },
+  {
+   "store_raw": "11 Main",
+   "price_raw": "16.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2q243v2v223b484v2&tid=1&seq=1793093990&plt=b66633ed83259e7b1dcb9f0d5dbf82ff"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "17.43",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z21353a484s2&tid=1&seq=1793093990&plt=eeca83f4d042973a0ca368b4327a7536"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "19.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2y253b4c4u2&tid=1&seq=1793093990&plt=5815f119c70ee4d0768f4959ef7b59c3"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=854049002088",
+ "lookup_status": "ok_offers",
+ "upc": "854049002088",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:39:49+00:00"
+}

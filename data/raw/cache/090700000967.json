@@ -1,0 +1,117 @@
+{
+ "title": "Herb Pharm Mullein Blend 1 fl oz Liq",
+ "brand": "Herb Pharm",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.49",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q203y24363e4a4&tid=1&seq=1793093286&plt=fc574c7d6c4f8340e9578f3d3643af10"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "10.5",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.95",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2x223z2z29464v2&tid=1&seq=1793093286&plt=3a808b6249f9470d25771dbe7190828a"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "13.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "6.57",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o263z2x233f4c4&tid=1&seq=1793093286&plt=f07acbed9d418e4101c04d886f16bfdf"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "13.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s2y2w2w2z27464&tid=1&seq=1793093286&plt=c68d3ced1a2813ec00b16d31224cbf8f"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "15.5",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p22303y2y2e4a4&tid=1&seq=1793093286&plt=c9d764339c7776b823c29edac73c5103"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "11.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o213y23333a494&tid=1&seq=1793093286&plt=843d4cd59091a8af99287643275d2b75"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "13.59",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2v2x203f444x2&tid=1&seq=1793093286&plt=d2006f4500813eeb4822758b2c135025"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "15.68",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2q253z23333b4d4w2&tid=1&seq=1793093286&plt=358fdd1a41400b823f43ad14a21c0f79"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "8.81",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "7.25",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o243x2v2237444y2&tid=1&seq=1793093286&plt=90c9194754105ccc6382d44cb5561c88"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "17.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23x26303w233b4a4y2&tid=1&seq=1793093286&plt=0261006c30e113c74b2a7797f0c9b549"
+  },
+  {
+   "store_raw": "Professional Supplement Center",
+   "price_raw": "15",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o243u21333b494v2&tid=1&seq=1793093286&plt=662f44150ddbc69d04800acb1f18f0dc"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "13.5",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s233t2v263b444v2&tid=1&seq=1793093286&plt=b1a8d125c432da3c6c3b8513a0d880df"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "15.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2z203f4b4r2&tid=1&seq=1793093286&plt=c123bfe9ef1b9ce23d7ae88e83e888fe"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=090700000967",
+ "lookup_status": "ok_offers",
+ "upc": "090700000967",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:28:05+00:00"
+}

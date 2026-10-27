@@ -1,0 +1,19 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Now Foods Cheer Up Buttercup Uplifting Blend 1 oz",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$3.82",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/733739076045"
+  }
+ ],
+ "http_status": 200,
+ "upc": "733739076045",
+ "source_url": "fixture://733739076045",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

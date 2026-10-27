@@ -1,0 +1,93 @@
+{
+ "title": "Vicks NyQuil, Nighttime Cold & Flu Symptom Relief, Relives Aches, Fever, Sore Throat, Sneezing, Runny Nose, Cough, 8 Fl Oz, Cherry Flavor",
+ "brand": "Vicks",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "11.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x253t213z2c474z2&tid=1&seq=1793093352&plt=bd28c839d007fa2bb1f49390da563221"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "12.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "3.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2v243z243036474r2&tid=1&seq=1793093352&plt=87f2d02364182ec2143cd8076792ecaa"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "13.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::7.39 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2p203t2w2z284a4v2&tid=1&seq=1793093352&plt=ad0bf3426ade9964e8224560d6c87f6f"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "13.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2p2z2u2x223a4b4r2&tid=1&seq=1793093352&plt=77cb39652b860c9803b1f3a11884be60"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "10.74",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213y2y26374b4&tid=1&seq=1793093352&plt=0c223660772e0e2fb3fd68fa6bfc1c07"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "5.04",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2s203u243038484&tid=1&seq=1793093352&plt=33c710c314d052ba6671d92fb90887df"
+  },
+  {
+   "store_raw": "Albertsons",
+   "price_raw": "0",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q233033333f4d4z2&tid=1&seq=1793093352&plt=94cd574a5bb0e29ee616a2499a41cd02"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "6.8",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s2z2y2x2236464u2&tid=1&seq=1793093352&plt=f9e55a9ae489240ae21d7dc1045f0cf9"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "22.12",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w253134303a4a4w2&tid=1&seq=1793093352&plt=de4d691740fdbea0bd5c811fbdd4cf40"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "14.52",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z203y2a4a4s2&tid=1&seq=1793093352&plt=4b959547af780bdce01b9ae999112df9"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=323900014251",
+ "lookup_status": "ok_offers",
+ "upc": "323900014251",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:29:11+00:00"
+}

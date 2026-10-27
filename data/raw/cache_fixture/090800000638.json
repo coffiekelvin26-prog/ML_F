@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Herb Pharm Clove 1 Oz",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$12.20",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/090800000638"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$12.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/090800000638"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$13.92",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/090800000638"
+  }
+ ],
+ "http_status": 200,
+ "upc": "090800000638",
+ "source_url": "fixture://090800000638",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

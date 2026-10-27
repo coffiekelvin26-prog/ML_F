@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Tasty Bite Organic Madras Lentils 3 Bean 10 Oz (Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$41.51",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/782733000396"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$39.53",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/782733000396"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$37.28",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/782733000396"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$41.89",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/782733000396"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$40.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/782733000396"
+  }
+ ],
+ "http_status": 200,
+ "upc": "782733000396",
+ "source_url": "fixture://782733000396",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

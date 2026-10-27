@@ -1,0 +1,85 @@
+{
+ "title": "Nubian Heritage Patchouli And Buriti - Soap - 2.25 Oz.",
+ "brand": "Nubian Heritage",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "11.39",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::14.82 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2u223t23323b4d4w2&tid=1&seq=1793093627&plt=eea070e4bc25496997b7c3780d09cc4d"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "14.83",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2t203v2w2y2e4c4u2&tid=1&seq=1793093627&plt=7571e02f8487f87e5772c0cb3f0987bb"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "6.24",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2v2w263a454s2&tid=1&seq=1793093627&plt=6032d69dc072ec5ca8a7208137828246"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "14.21",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2w223w2v2y2b4d4t2&tid=1&seq=1793093627&plt=f8e261a12243752ecf2c735a21b0702a"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "8.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s2232333x284d4q2&tid=1&seq=1793093627&plt=88156d486e1326ce4ca7e632f3131ac3"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "9.37",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w24323w2339464r2&tid=1&seq=1793093627&plt=41ace1f91d04e9ad85adeaf4d21223c6"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "9.15",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z21353a494v2&tid=1&seq=1793093627&plt=d43d8085a1ce3e61e9b0f4ed3cc688cc"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "13.95",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:15.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x25323w2437474q2&tid=1&seq=1793093627&plt=d18c1c315add54b9cc686cd541d66778"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "10.55",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2p223v20333d454w2&tid=1&seq=1793093627&plt=cb31fe1f82c5996469f46e9cbaef84d1"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=764302122326",
+ "lookup_status": "ok_offers",
+ "upc": "764302122326",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:33:46+00:00"
+}

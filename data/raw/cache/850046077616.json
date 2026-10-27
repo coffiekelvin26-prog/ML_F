@@ -1,0 +1,29 @@
+{
+ "title": "Naturverse Brain Mushroom Support COG Powder Capsules 60 VegCaps",
+ "brand": "Naturverse",
+ "offers": [
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "18.26",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13x213t2w223e464u2&tid=1&seq=1793093924&plt=a8a4d8a0aa6db1677bb230d45d68463a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "11.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2b464z223&tid=1&seq=1793093924&plt=ae1a4de056a643d0dd706654ed545015"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=850046077616",
+ "lookup_status": "ok_offers",
+ "upc": "850046077616",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:38:43+00:00"
+}

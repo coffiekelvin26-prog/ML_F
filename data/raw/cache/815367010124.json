@@ -1,0 +1,109 @@
+{
+ "title": "PETER RABBIT ORGANICS, PUMPKIN TREE, ORGANIC FRUIT SNACK, MANGO, BANANA AND ORANGE",
+ "brand": "Peter Rabbit Organics",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "26.45",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::8.43 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o2232303z2b454&tid=1&seq=1793093781&plt=5cb5c255a75c17297b2b572b2adeb442"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "26.08",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s233234343e474&tid=1&seq=1793093781&plt=23f86943ea0d06fe5ea26d2dd941a0a8"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "25.11",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213u2v2z2f4a4&tid=1&seq=1793093781&plt=18b70d7436cd6f8e91879a6fc2605c92"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "1.92",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2032353c494q2&tid=1&seq=1793093781&plt=4b1a110e39aee7318355135511258557"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "1.69",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2t24323v263f464u2&tid=1&seq=1793093781&plt=7243176d95b77bce65d036a56e91c29f"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "25.11",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::0.00 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2034303c4a4r2&tid=1&seq=1793093781&plt=de9e2259f9046dd3e59b4897acb6f820"
+  },
+  {
+   "store_raw": "Albertsons",
+   "price_raw": "0",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q23303x213c4b4z2&tid=1&seq=1793093781&plt=06258b3d3296c1fd7dba0d0e41bce0c7"
+  },
+  {
+   "store_raw": "Pricefalls.com",
+   "price_raw": "47.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q263z243z2f454q2&tid=1&seq=1793093781&plt=8b491b608f9dacb19625e83dd3564c17"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "15.26",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s22303x2z2d464q2&tid=1&seq=1793093781&plt=fe82e5e6c39b867d7856ac492dd11ff2"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "25.14",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w24323x203d4c4r2&tid=1&seq=1793093781&plt=d0ee69218a8ea15c88c50311f61ecaab"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "34.87",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z213538494q2&tid=1&seq=1793093781&plt=3f227a7825475e2b1a6e243c1e81555c"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "43.27",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2c464t203&tid=1&seq=1793093781&plt=668ee0356f458f999c65631b35cc6df2"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=815367010124",
+ "lookup_status": "ok_offers",
+ "upc": "815367010124",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:36:20+00:00"
+}

@@ -1,0 +1,75 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "I And Love And You Beef Booyah Stew Canned Dog Food 13 Oz(Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$117.94",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/818336010170"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$113.28",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/818336010170"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$114.29",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/818336010170"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$103.08",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/818336010170"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$116.15",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/818336010170"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$125.24",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/818336010170"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$95.90",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/818336010170"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$107.75",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/818336010170"
+  }
+ ],
+ "http_status": 200,
+ "upc": "818336010170",
+ "source_url": "fixture://818336010170",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Larabar Bar Pnut Bttr Ckie 1.7 Oz(Case Of 16)",
+ "offers": [
+  {
+   "store_raw": "Target",
+   "price_raw": "$89.52",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/021908509167"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$82.61",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/021908509167"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$93.85",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/021908509167"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$81.65",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/021908509167"
+  }
+ ],
+ "http_status": 200,
+ "upc": "021908509167",
+ "source_url": "fixture://021908509167",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

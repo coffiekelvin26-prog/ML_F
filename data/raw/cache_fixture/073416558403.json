@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Lundberg Thin Stackers Basil And Thyme Puffed Grain Cakes 6 Oz(Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$27.37",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/073416558403"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$29.83",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/073416558403"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$35.73",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/073416558403"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$30.11",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/073416558403"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$28.96",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/073416558403"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$32.91",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/073416558403"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$33.91",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/073416558403"
+  }
+ ],
+ "http_status": 200,
+ "upc": "073416558403",
+ "source_url": "fixture://073416558403",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

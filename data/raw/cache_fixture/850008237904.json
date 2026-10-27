@@ -1,0 +1,19 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Jojos Chocolate Dark Chocolate Pretzel Bites 3 Oz(Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "eBay",
+   "price_raw": "$25.12",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/850008237904"
+  }
+ ],
+ "http_status": 200,
+ "upc": "850008237904",
+ "source_url": "fixture://850008237904",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Larabar Lemon Bar 9.6 Oz(Case Of 8)",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$75.86",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/021908115276"
+  }
+ ],
+ "http_status": 200,
+ "upc": "021908115276",
+ "source_url": "fixture://021908115276",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

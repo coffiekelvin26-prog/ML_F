@@ -1,0 +1,69 @@
+{
+ "title": "NAIRN'S, OATMEAL GRAHAMS",
+ "brand": "Nairn s",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "40.64",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.10 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2t2y2y2v213d4a4t2&tid=1&seq=1793093440&plt=f403350bd19a3b393bf7be7260d93106"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "54.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2u263z2z213a4d4w2&tid=1&seq=1793093440&plt=b7eab9cc57d64e37e87c3c411cda0368"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "46.98",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z203y2c444x2&tid=1&seq=1793093440&plt=58e5208a81f4a5c602f28d344071300a"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "5.74",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "3.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2w2x2x21353d4b4s2&tid=1&seq=1793093440&plt=a5e7efc09fcc5332d6cd9d9f890d3543"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "4.7",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s2z2y2w2z28454w2&tid=1&seq=1793093440&plt=798b36ca824214a4f5d9007e68b796a7"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "60.24",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w2530313z28484q2&tid=1&seq=1793093440&plt=daf1e4b6e8ca6874014cd45d11272365"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "42.71",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d4d4w2v2&tid=1&seq=1793093440&plt=44caf8632a516ddaa4d0d6772c45291f"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=612322030032",
+ "lookup_status": "ok_offers",
+ "upc": "612322030032",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:30:39+00:00"
+}

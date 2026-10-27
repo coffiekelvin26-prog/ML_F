@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Traditional Medicinals Organic Nighty Night Valerian",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$6.95",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/032917002198"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$5.87",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/032917002198"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$5.78",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/032917002198"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$6.21",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/032917002198"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$6.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/032917002198"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$5.48",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/032917002198"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$5.58",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/032917002198"
+  }
+ ],
+ "http_status": 200,
+ "upc": "032917002198",
+ "source_url": "fixture://032917002198",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

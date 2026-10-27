@@ -1,0 +1,45 @@
+{
+ "title": "Vicks VapoBath Vapor Crystals - 15oz",
+ "brand": "Vicks",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "13.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2o2z2x203x294d4t2&tid=1&seq=1793093407&plt=4eb859141f0808d3b8d8f7bdfc9ac0f7"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "15.03",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q263u203636444z2&tid=1&seq=1793093407&plt=a14da2d1bb7ec2132eed28c5a4308749"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "9.94",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2o2z2u2y2z2c4d4w2&tid=1&seq=1793093407&plt=f3f2c4c693094d88ea3350ee9d6abcbf"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "9.45",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z29484x2w2&tid=1&seq=1793093407&plt=9f39c6ed2654906bc291c64564ec84db"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=323900041370",
+ "lookup_status": "ok_offers",
+ "upc": "323900041370",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:30:06+00:00"
+}

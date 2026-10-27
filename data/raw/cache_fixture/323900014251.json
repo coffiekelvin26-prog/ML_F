@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Vicks Nyquil Cold And Flu Liquid Cherry",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$8.02",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/323900014251"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$8.26",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/323900014251"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$8.55",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/323900014251"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$7.16",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/323900014251"
+  }
+ ],
+ "http_status": 200,
+ "upc": "323900014251",
+ "source_url": "fixture://323900014251",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

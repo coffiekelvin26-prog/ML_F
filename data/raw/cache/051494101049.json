@@ -1,0 +1,101 @@
+{
+ "title": "MegaFood Women s One Daily Multivitamin - Iron  B Vitamins  Vitamins C & D3 - 60 Servings",
+ "brand": "MegaFood",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "37.93",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2y2u213y2f4c4y2&tid=1&seq=1793093198&plt=ca3b1f117b07e73873c3803816ce9083"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "40.96",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2p26303x243a454z2&tid=1&seq=1793093198&plt=e3a044d92fcbb6767dc219b8c81ed2f2"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "36.12",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p223x2z253f4a4&tid=1&seq=1793093198&plt=0600175e7b58f70c457e28424add3683"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "30.93",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o21323z223a4b4&tid=1&seq=1793093198&plt=8a4c04d9338809a7b46a712b981095c3"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "37.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2o2y2x2v253e494w2&tid=1&seq=1793093198&plt=4fc91979e6faa1ef9ae0504b9364ab80"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "37.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2v233t21303a464t2&tid=1&seq=1793093198&plt=7d87fa90f1b2068d5973fde8a9785143"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "27.94",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2o2y2w2134384c4s2&tid=1&seq=1793093198&plt=79e8f9c96899c6fad8f830ee0eecb670"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "59.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23x26303w223f444t2&tid=1&seq=1793093198&plt=a14a6e10e665cdd49ede370d6911a4fc"
+  },
+  {
+   "store_raw": "Professional Supplement Center",
+   "price_raw": "40.13",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o243u21333f464r2&tid=1&seq=1793093198&plt=f32279fbea59f0ebe0e120cb7c8d5ec4"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "36.12",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p203v2x26394c4r2&tid=1&seq=1793093198&plt=d258bf1e712ba6f9f1e465dcfafe3b54"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "37.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2039464s223&tid=1&seq=1793093198&plt=177e5780133957be94bccd4cad62a0ad"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=051494101049",
+ "lookup_status": "ok_offers",
+ "upc": "051494101049",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:26:37+00:00"
+}

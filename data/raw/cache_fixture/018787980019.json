@@ -1,0 +1,27 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Dr.Bronner's Organic Hair Creme Lavender 177 Ml",
+ "offers": [
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$7.10",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/018787980019"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$7.92",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/018787980019"
+  }
+ ],
+ "http_status": 200,
+ "upc": "018787980019",
+ "source_url": "fixture://018787980019",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

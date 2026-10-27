@@ -1,0 +1,93 @@
+{
+ "title": "I And Love And You - Grain Free Dog Food Beef Booyah Stew - 13 oz.",
+ "brand": "I and Love and You",
+ "offers": [
+  {
+   "store_raw": "petco",
+   "price_raw": "32.28",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p253y2x253a4&tid=1&seq=1793093825&plt=b744e50ea395a546fd0c985d661e84a6"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "4.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23t213x243z294b4v2&tid=1&seq=1793093825&plt=a60aa09057a381ea009e0259efd7fb0f"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "7.08",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::8.10 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u213u2v2z264b4x2&tid=1&seq=1793093825&plt=a233a26c9cd39eddbabc17b78cac2b85"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "37.97",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2s2y2x22343f4d4y2&tid=1&seq=1793093825&plt=d204b12df8e7c6c350c279d62f882300"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "47.46",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "9.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2s263z2v213c444w2&tid=1&seq=1793093825&plt=439982cb03c5421786688230cb547502"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "23.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2s2z2u2x223b4b4s2&tid=1&seq=1793093825&plt=89c4eb31453103ef982aee1f50e81668"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "58.15",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.95 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s233z23303c484u2&tid=1&seq=1793093825&plt=0760801b26354ba12de3578d3b63b0b2"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "23.86",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s233w2y253e4c4t2&tid=1&seq=1793093825&plt=68eddcff14c4dd4a428e1981d89a8c73"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "40.55",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w24323x22394a4u2&tid=1&seq=1793093825&plt=46be35a11e14d58bd112e4abde8483b1"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "82.25",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203d444y223&tid=1&seq=1793093825&plt=138369db89a874f4fc0e723573831f0a"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=818336010170",
+ "lookup_status": "ok_offers",
+ "upc": "818336010170",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:37:04+00:00"
+}

@@ -1,0 +1,27 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Burts Bees Detoxifying Biocellulose Gel Mask 1 Count (Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$49.97",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/792850649316"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$51.43",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/792850649316"
+  }
+ ],
+ "http_status": 200,
+ "upc": "792850649316",
+ "source_url": "fixture://792850649316",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

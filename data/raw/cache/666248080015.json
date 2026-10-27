@@ -1,0 +1,77 @@
+{
+ "title": "Herbatint Haircolor Application Kit - 4 per case.",
+ "brand": "Herbatint",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "7.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.95",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2x2y233y2e474u2&tid=1&seq=1793093539&plt=f8cb1760e493040364eca930ad85fcdc"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "15.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.62 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u213u2v2z2c4a4y2&tid=1&seq=1793093539&plt=2bc467217b34569b2259c6722dc8e26e"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "34.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2t213z243538464q2&tid=1&seq=1793093539&plt=9676e3dfcf067741fa15fc1e4a15ba05"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "13.07",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2o25313y253b484z2&tid=1&seq=1793093539&plt=297a26fc330d0718d771c9bc07ea6f41"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "31.96",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.95 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x213x233d4a4y2&tid=1&seq=1793093539&plt=d6474ee33bfcc71ba9c6f593bfee5fc9"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "38.13",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w23313z213f464q2&tid=1&seq=1793093539&plt=eba616ea8ff16978a0385e0dbe6bc176"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "40.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z223138444r2&tid=1&seq=1793093539&plt=8b4cd7fe140ecd2458ee3c35089effb3"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "25.1",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b464q2y2&tid=1&seq=1793093539&plt=20a3090dc137d0173477745a5b37a318"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=666248080015",
+ "lookup_status": "ok_offers",
+ "upc": "666248080015",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:32:18+00:00"
+}

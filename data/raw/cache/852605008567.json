@@ -1,0 +1,45 @@
+{
+ "title": "FILLO'S Walking Tamales Bean Salsa Verde - 4oz",
+ "brand": "FILLO'S",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "22.13",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::12.83 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13v223234343e4a4w2&tid=1&seq=1793093968&plt=f76a0b7a53b21fb25b6326866b7e1190"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "4.96",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "3.96",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2y2z2v2x2b4a4r223&tid=1&seq=1793093968&plt=57cdec3ff666c226e07d934c4ab83c91"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "1.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13t24303z2y2d484v2&tid=1&seq=1793093968&plt=e40f716724210e56d814dabf9b4a7df7"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "26.73",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2038494z2u2&tid=1&seq=1793093968&plt=6b6d0a0bdbc3f07aad5c920e9dad7259"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=852605008567",
+ "lookup_status": "ok_offers",
+ "upc": "852605008567",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:39:27+00:00"
+}

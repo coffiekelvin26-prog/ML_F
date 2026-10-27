@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Divina Peruvian Pepper Jam 8.5 Oz(Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$449.40",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/631723203876"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$90.85",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/631723203876"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$83.16",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/631723203876"
+  }
+ ],
+ "http_status": 200,
+ "upc": "631723203876",
+ "source_url": "fixture://631723203876",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

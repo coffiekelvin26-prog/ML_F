@@ -1,0 +1,61 @@
+{
+ "title": "Tints of Nature Permanent Color 4CH Rich Chocolate Brown 4.4 oz Box",
+ "brand": "Tints of Nature",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "20.77",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.10 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2q233t24323b4b4q2&tid=1&seq=1793093561&plt=191b77ad0c0c4d78d4727fcdb712c9f4"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "17.09",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o21303w223f4d4&tid=1&seq=1793093561&plt=6220d1f58af5ac8541526749d36401e0"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "14.74",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2x263031363c494s2&tid=1&seq=1793093561&plt=1aa735d8baeb9f242ebd0d12a1b2b7a4"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "20.11",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2o223u213z28484q2&tid=1&seq=1793093561&plt=79b9e768f08f4ce83c15c9eb2559e78a"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "11.96",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:0.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2z2x2z2x2a454w2&tid=1&seq=1793093561&plt=0c5313a47f08243fde61a78c405f1bc3"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "18.73",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2z2x2c4c4r2&tid=1&seq=1793093561&plt=4f77451a0ea71eeb143d3fa01006d6b0"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=704326102126",
+ "lookup_status": "ok_offers",
+ "upc": "704326102126",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:32:40+00:00"
+}

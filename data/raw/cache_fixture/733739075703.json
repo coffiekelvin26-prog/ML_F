@@ -1,0 +1,59 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Now Foods Orange Oil 1 OZ",
+ "offers": [
+  {
+   "store_raw": "Target",
+   "price_raw": "$6.05",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/733739075703"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$5.52",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/733739075703"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$6.04",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/733739075703"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$5.62",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/733739075703"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$5.66",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/733739075703"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$6.45",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/733739075703"
+  }
+ ],
+ "http_status": 200,
+ "upc": "733739075703",
+ "source_url": "fixture://733739075703",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

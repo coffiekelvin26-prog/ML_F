@@ -1,0 +1,12 @@
+{
+ "title": null,
+ "brand": null,
+ "offers": [],
+ "structure": "not_found",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=858551007388",
+ "lookup_status": "not_found",
+ "upc": "858551007388",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:40:44+00:00"
+}

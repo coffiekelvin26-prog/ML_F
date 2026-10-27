@@ -1,0 +1,77 @@
+{
+ "title": "ALL NATURAL LOW FAT BEEF JERKY",
+ "brand": "Field Trip",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "9.21",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::8.22 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2v2y2130363a444u2&tid=1&seq=1793094001&plt=65a3c9c6e1dc77fab1777480212dc4de"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "48.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2q22313v2338444v2&tid=1&seq=1793094001&plt=68295139d188d229c56f3bcb7312defd"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "57.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "10.67",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2v2x2v203z2f464x2&tid=1&seq=1793094001&plt=0c9133b5fda9158612a39159caa159e3"
+  },
+  {
+   "store_raw": "Eastern Mountain Sports",
+   "price_raw": "6.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o203v23343d444z2&tid=1&seq=1793094001&plt=e4a195677e3a60a4996be1d658db0ebe"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "44.43",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.95 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2r2z223w2536454z2&tid=1&seq=1793094001&plt=62d29f5ac21184f05a4743f265683b5a"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "6.78",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s22303z203e464x2&tid=1&seq=1793094001&plt=ce69e8b789dfcf2096c2192ba72c9716"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "57.55",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z223x2f454s2&tid=1&seq=1793094001&plt=6d14acfd16f3f188733efe031c95acd6"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "83.62",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b464q223&tid=1&seq=1793094001&plt=ef87f4e97f13c48aa019bf806dffcf21"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=854966005018",
+ "lookup_status": "ok_offers",
+ "upc": "854966005018",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:40:00+00:00"
+}

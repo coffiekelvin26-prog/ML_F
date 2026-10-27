@@ -1,0 +1,53 @@
+{
+ "title": "Vicks Sinex Saline Nasal Spray Ultra Fine Mist - 5oz",
+ "brand": "Sinex",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "13.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t223v2w2y29464y2&tid=1&seq=1793093418&plt=da3ba47a432102594f6ee168fd014aca"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "9.96",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03v2z2u22353e484r2&tid=1&seq=1793093418&plt=8feb7fbbc61a4b86627e21199102d136"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s2z2x23323d444y2&tid=1&seq=1793093418&plt=a004981f418ffdfdbeffcf606ac28bb8"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "13.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w22313c4c4r2&tid=1&seq=1793093418&plt=3406c4206c2f885a99ba82e8e5c99315"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "11.58",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2x2v23374a4w2z2&tid=1&seq=1793093418&plt=adacce4f9f80cc73667af4ffa3950975"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=323900041509",
+ "lookup_status": "ok_offers",
+ "upc": "323900041509",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:30:17+00:00"
+}

@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "California Natural Super Moisture Conditioner 16.5 Oz",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$31.75",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/850056288293"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$29.19",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/850056288293"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$28.21",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/850056288293"
+  }
+ ],
+ "http_status": 200,
+ "upc": "850056288293",
+ "source_url": "fixture://850056288293",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

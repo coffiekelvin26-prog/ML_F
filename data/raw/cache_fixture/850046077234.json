@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Naturverse Mushroom Immune Powder Capsules",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$6.40",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/850046077234"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$7.00",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/850046077234"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$8.17",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/850046077234"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$6.73",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/850046077234"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$3.55",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "850046077234",
+ "source_url": "fixture://850046077234",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

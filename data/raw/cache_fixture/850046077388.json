@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Naturverse Milk Thistle Powder Capsules Standardized",
+ "offers": [
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$9.05",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/850046077388"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$9.09",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/850046077388"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$10.67",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/850046077388"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$9.83",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/850046077388"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$9.22",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/850046077388"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$8.95",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/850046077388"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$9.61",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/850046077388"
+  }
+ ],
+ "http_status": 200,
+ "upc": "850046077388",
+ "source_url": "fixture://850046077388",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

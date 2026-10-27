@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Now Foods Inositol Vegetarian 4 OZ",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$13.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/733739005274"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$14.53",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/733739005274"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$12.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/733739005274"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$12.42",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/733739005274"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$12.25",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/733739005274"
+  }
+ ],
+ "http_status": 200,
+ "upc": "733739005274",
+ "source_url": "fixture://733739005274",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,45 @@
+{
+ "title": "Tea Tree Therapy Anti Fungal Serum",
+ "brand": "Tea Tree Therapy",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "11.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0.01",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2r233w22333a484w2&tid=1&seq=1793093506&plt=6dff996e0183b736e96d9eba69a6b978"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "15.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.42 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03s223u223637494z2&tid=1&seq=1793093506&plt=344143c55c3fbc7a8171d0a27a26bf8c"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "11.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2v223u20333d4b4w2&tid=1&seq=1793093506&plt=42c8eb2b3435f989aab831a746c81417"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "12.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z274b4u2t2&tid=1&seq=1793093506&plt=a0942393caac3d60e47c58c1a298a5a9"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=637792950109",
+ "lookup_status": "ok_offers",
+ "upc": "637792950109",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:31:45+00:00"
+}

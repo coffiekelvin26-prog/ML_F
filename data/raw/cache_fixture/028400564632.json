@@ -1,0 +1,59 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Stacys Pita Chip Pita Lg Simply Naked 7.33 Oz(Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$80.70",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/028400564632"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$95.12",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/028400564632"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$75.86",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/028400564632"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$83.58",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/028400564632"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$97.51",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/028400564632"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$89.70",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/028400564632"
+  }
+ ],
+ "http_status": 200,
+ "upc": "028400564632",
+ "source_url": "fixture://028400564632",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Divina 385895 8.5 oz Peruvian Pepper Jam - Pack of 12",
+ "brand": "Divina",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "59.81",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::13.87 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13v233v2w2637444x2&tid=1&seq=1793093473&plt=dafcc777115b1d2fbd06fd6254aa04a9"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "67.86",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2030303e444u213&tid=1&seq=1793093473&plt=b938500b55df263b20a7a97034b5ce89"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "93.6",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b4c4y2u2&tid=1&seq=1793093473&plt=5e6b02edaa08489c637be58fa82885d9"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=631723203876",
+ "lookup_status": "ok_offers",
+ "upc": "631723203876",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:31:12+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "n_products": 87,
+  "n_rows": 751,
+  "sufficiency": {
+    "enough_data": true,
+    "message": "87 independent products / 751 store-price rows (thresholds: 50 / 150). Enough for an exploratory model; conclusions are still tentative."
+  },
+  "baseline": {
+    "mae": 4.933998002663115,
+    "rmse": 7.663453970370802,
+    "mape_pct": 30.45207659629548,
+    "n": 751
+  },
+  "models": {
+    "linear_regression": {
+      "mae": 14.607635505473027,
+      "rmse": 19.975211828684497,
+      "mape_pct": 93.42947172826827,
+      "n": 751,
+      "mae_improvement_vs_baseline_pct": -196.06083134992326
+    },
+    "random_forest": {
+      "mae": 4.521180505216533,
+      "rmse": 7.358771297208005,
+      "mape_pct": 27.442461139459308,
+      "n": 751,
+      "mae_improvement_vs_baseline_pct": 8.366794984995227
+    },
+    "xgboost": {
+      "mae": 4.526118211592742,
+      "rmse": 7.301161361363392,
+      "mape_pct": 27.681118830890515,
+      "n": 751,
+      "mae_improvement_vs_baseline_pct": 8.266719825387462
+    }
+  },
+  "chosen": "random_forest",
+  "cv_mae_pct": 27.442461139459308,
+  "best_model_by_cv_mae": "random_forest",
+  "decision": "random_forest beats the baseline MAE by 8.4% in grouped CV -> used for reference prices.",
+  "flag_threshold_pct": 10.0,
+  "min_comparable_stores": 2,
+  "status_counts": {
+    "Review \u2014 below reference": 49,
+    "Review \u2014 above reference": 18,
+    "Uncertain product match": 15,
+    "Normal": 13,
+    "Insufficient comparable prices": 5
+  },
+  "synthetic_data_warning": "SYNTHETIC DATA: web prices in this workbook come from fixture mode and/or the Aphnimandi price column is synthetic. Do not use for pricing decisions."
+}

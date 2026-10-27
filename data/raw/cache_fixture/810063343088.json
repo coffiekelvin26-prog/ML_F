@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Death Wish Coffee Organic Ground Coffee Espresso Roast 9 Oz(Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$38.70",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/810063343088"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$40.22",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/810063343088"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$34.43",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/810063343088"
+  }
+ ],
+ "http_status": 200,
+ "upc": "810063343088",
+ "source_url": "fixture://810063343088",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

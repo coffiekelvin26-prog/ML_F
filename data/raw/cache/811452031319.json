@@ -1,0 +1,37 @@
+{
+ "title": "Tosi Snacks Cashew Coconut Organic Bars - 6g Protein - 5oz/5pk",
+ "brand": "Tosi Snacks",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "13.16",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.47 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2y2v2v2y26474u223&tid=1&seq=1793093748&plt=85b698846dbf50866b86feb84c4cb001"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "8.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o223v24303a484y2x2&tid=1&seq=1793093748&plt=66cfdf8919fa73767e2f5f7f58f7fde5"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "41.83",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2036474t2x2&tid=1&seq=1793093748&plt=fa46e850c7da9d15d1b158c8a5bf2a6e"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=811452031319",
+ "lookup_status": "ok_offers",
+ "upc": "811452031319",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:35:47+00:00"
+}

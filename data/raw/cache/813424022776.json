@@ -1,0 +1,53 @@
+{
+ "title": "Acure Ultra Hydrating Shampoo - 8 fl oz",
+ "brand": "Acure",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "12.78",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::15.22 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03x253y2z2137454x2&tid=1&seq=1793093770&plt=72aab7d19278819307d286938e5dd445"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "6.67",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2x2632333z2b4a4w2&tid=1&seq=1793093770&plt=894c7decd6b5f3e62e12d694b51f6281"
+  },
+  {
+   "store_raw": "WalMart Canada",
+   "price_raw": "19.97",
+   "currency_raw": "CAD",
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o233031313c4a4t2v2&tid=1&seq=1793093770&plt=6c4a922cfe19d37a778ea0d4ccce153e"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2o233v2x233e4d4z2&tid=1&seq=1793093770&plt=49815bf0583398459e179572d6d8cfd7"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2y2f454y2w2&tid=1&seq=1793093770&plt=cf7239c30316083727f97eeb3df6a1df"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=813424022776",
+ "lookup_status": "ok_offers",
+ "upc": "813424022776",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:36:09+00:00"
+}

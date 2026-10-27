@@ -1,0 +1,53 @@
+{
+ "title": "WHITE POPCORN",
+ "brand": "Bob s Red Mill",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "10.76",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "7.33",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o223v24333d4c4r2&tid=1&seq=1793093143&plt=8b68126292ace4fe5a3e9acede056e74"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "17.65",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z2z263f4d4v2&tid=1&seq=1793093143&plt=25969852161263e8678cc57cebe3fc50"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "5.77",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "3.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2v223y23343e484s2&tid=1&seq=1793093143&plt=28f5365ff90dd4ec561c4b5e1d750a2b"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "40.63",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2s26303z2z29444x2&tid=1&seq=1793093143&plt=4b5dea6d9d96b2b7905a9121960867fc"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "30.25",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d444v223&tid=1&seq=1793093143&plt=389a6ea3221d5f78ccd1bba098e55bf3"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=039978022950",
+ "lookup_status": "ok_offers",
+ "upc": "039978022950",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:25:42+00:00"
+}

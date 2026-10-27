@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Herb Pharm Mullein Blend 1 Oz",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$12.30",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/090700000967"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$12.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/090700000967"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$11.71",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/090700000967"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$14.62",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/090700000967"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$12.69",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/090700000967"
+  }
+ ],
+ "http_status": 200,
+ "upc": "090700000967",
+ "source_url": "fixture://090700000967",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

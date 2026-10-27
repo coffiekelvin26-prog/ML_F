@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Nature's Way Umcka Cold+Flu Elderberry Syrup 4 oz",
+ "offers": [
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$16.81",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/033674158456"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$20.25",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/033674158456"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a311.52",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "033674158456",
+ "source_url": "fixture://033674158456",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

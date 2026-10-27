@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Traditional Medicinals Organic Echinacea Plus Elderberry Tea",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$7.95",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/032917001542"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$8.37",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/032917001542"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$8.55",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/032917001542"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$8.10",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/032917001542"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$44.72",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/032917001542"
+  }
+ ],
+ "http_status": 200,
+ "upc": "032917001542",
+ "source_url": "fixture://032917001542",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

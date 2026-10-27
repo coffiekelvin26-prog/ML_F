@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Endangered Species Choc Bar Chimpnz Drk Choc Case of 12 X 3 Oz",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$66.34",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/037014242379"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$71.62",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/037014242379"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$78.50",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/037014242379"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$61.02",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/037014242379"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$70.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/037014242379"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a341.53",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$34.61",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "037014242379",
+ "source_url": "fixture://037014242379",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

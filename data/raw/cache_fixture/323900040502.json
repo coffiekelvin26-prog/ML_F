@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Vicks VapoCool Sore Throat Lozenges Winterfrost",
+ "offers": [
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$8.91",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/323900040502"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$8.31",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/323900040502"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$10.02",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/323900040502"
+  }
+ ],
+ "http_status": 200,
+ "upc": "323900040502",
+ "source_url": "fixture://323900040502",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,27 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Nature Made Potassium Gluconate 90 Mg",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$18.87",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/031604013585"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$17.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/031604013585"
+  }
+ ],
+ "http_status": 200,
+ "upc": "031604013585",
+ "source_url": "fixture://031604013585",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,117 @@
+{
+ "title": "Jarrow Formulas Acetyl L-Carnitine  Antioxidant Protection for the Brain  500 mg  60 Capsules",
+ "brand": "Jarrow Formulas",
+ "offers": [
+  {
+   "store_raw": "Newegg Canada",
+   "price_raw": "22.74",
+   "currency_raw": "CAD",
+   "condition_raw": "New",
+   "shipping_raw": "0.01",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03q253t2x2238484s2&tid=1&seq=1793093693&plt=8457e3275364962b6f3fb2f884f55228"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "13.77",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.49",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q203w21323b4c4&tid=1&seq=1793093693&plt=e4ac872bf6fae4d845a18c47054c5f08"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "16.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "2.00",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2x2w213x26464s2&tid=1&seq=1793093693&plt=c9cac0ef62447c2f3e502fa4bf3f7956"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "17.67",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p223x213436464&tid=1&seq=1793093693&plt=3ececcdbff3cdac90247569884335045"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "13.77",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o213z2w2039444&tid=1&seq=1793093693&plt=dfc060b512e11d6e9bb036fad1caa5e2"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "20.25",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213x22363b4b4&tid=1&seq=1793093693&plt=abeba091c29fcf52aea32487f1ee5629"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "20.6",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q2y2w20313b484q2&tid=1&seq=1793093693&plt=6ef4f5b34b0a58fbebc5c559cca8779b"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "13.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2q203u203x28454t2&tid=1&seq=1793093693&plt=70e85d305481ffcb6a4883dff208d270"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "27.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23x26303w223b454q2&tid=1&seq=1793093693&plt=5bbf38be9b4f3e4600147e479566d156"
+  },
+  {
+   "store_raw": "Professional Supplement Center",
+   "price_raw": "19.51",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x243u2w223c454w2&tid=1&seq=1793093693&plt=aa3985e616355abd1cb576f982bfd03b"
+  },
+  {
+   "store_raw": "Vita Living",
+   "price_raw": "22.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q243x2z233f4b4x2&tid=1&seq=1793093693&plt=e328f27a70ef2494fb7960caea67e3ec"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "15.41",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p203w2z2z2f4d4t2&tid=1&seq=1793093693&plt=c1a75dfa4cb796e7b5188da5b95bc923"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "16.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2o2x2t223437494w2&tid=1&seq=1793093693&plt=f7b917b9b92ed9145b26702479d183dc"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=790011150374",
+ "lookup_status": "ok_offers",
+ "upc": "790011150374",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:34:52+00:00"
+}

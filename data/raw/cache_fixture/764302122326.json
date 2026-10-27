@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Nubian Heritage Patchouli and Buriti 24 Hour Deodorant Stick 2.25 Oz",
+ "offers": [
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$8.28",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/764302122326"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$8.89",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/764302122326"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$8.22",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/764302122326"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$9.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/764302122326"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$8.07",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/764302122326"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$8.65",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/764302122326"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$4.47",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "764302122326",
+ "source_url": "fixture://764302122326",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

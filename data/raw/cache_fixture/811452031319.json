@@ -1,0 +1,19 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Tosi Organic SuperBites Cashew Coconut 4 Oz (Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$175.33",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/811452031319"
+  }
+ ],
+ "http_status": 200,
+ "upc": "811452031319",
+ "source_url": "fixture://811452031319",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

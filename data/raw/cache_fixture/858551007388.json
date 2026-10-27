@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Artisan Tropic Organic Crackers Sea Salt Grain Free 4.25 Oz (Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$25.84",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/858551007388"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$28.03",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/858551007388"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$24.38",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/858551007388"
+  }
+ ],
+ "http_status": 200,
+ "upc": "858551007388",
+ "source_url": "fixture://858551007388",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

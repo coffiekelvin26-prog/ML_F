@@ -1,0 +1,8 @@
+{
+ "lookup_status": "error",
+ "error": "Timeout (synthetic)",
+ "upc": "030985004830",
+ "source_url": "fixture://030985004830",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,75 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Aura Cacia 100% Pure Essential Oil Lemon 0.5 Oz",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$6.24",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/051381911249"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$7.72",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/051381911249"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$6.56",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/051381911249"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$7.28",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/051381911249"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$6.12",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/051381911249"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$6.30",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/051381911249"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$6.40",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/051381911249"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$8.02",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/051381911249"
+  }
+ ],
+ "http_status": 200,
+ "upc": "051381911249",
+ "source_url": "fixture://051381911249",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

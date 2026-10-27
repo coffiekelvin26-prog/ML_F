@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Truely Truely Protein Cereal Fruity 6 X 198 Grams",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$6.34",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/627987825770"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$5.91",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/627987825770"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$6.79",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/627987825770"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$5.94",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/627987825770"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$6.04",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/627987825770"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$5.84",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/627987825770"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$3.21",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "627987825770",
+ "source_url": "fixture://627987825770",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

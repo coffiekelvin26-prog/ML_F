@@ -1,0 +1,29 @@
+{
+ "title": "Wileys Finest CatchFree Omega Full Spectrum 60 Softgel",
+ "brand": "",
+ "offers": [
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "31.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q263u223638464w2&tid=1&seq=1793094023&plt=5fe1a74555f7c0fd04d8c33678402d5f"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "39.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x203333394a4q2y2&tid=1&seq=1793094023&plt=04a3b4ba4f3421063e931a1b6051cb9a"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=857188004661",
+ "lookup_status": "ok_offers",
+ "upc": "857188004661",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:40:22+00:00"
+}

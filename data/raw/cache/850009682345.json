@@ -1,0 +1,29 @@
+{
+ "title": "KHCH00396542 1.76 oz Krispi Nougat Keto Swedish Style Snack Bar",
+ "brand": "Nicks",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "6.32",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::10.01 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23x2z2z2y2x27444u2&tid=1&seq=1793093869&plt=409dcde785c3fc07382a3cc8573158af"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "61.75",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2x2v2338444w2z2&tid=1&seq=1793093869&plt=1d6100d378bc23bb342ba7918fc3dd3a"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=850009682345",
+ "lookup_status": "ok_offers",
+ "upc": "850009682345",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:37:48+00:00"
+}

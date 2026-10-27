@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Derma e Pycnogenol and Hyaluronic Acid Eye Creme 0.5oz",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$6.22",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/030985019759"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$5.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/030985019759"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$5.34",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/030985019759"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a33.53",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$2.95",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "030985019759",
+ "source_url": "fixture://030985019759",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,59 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Bulletproof Brain Octane C8 MCT Oil Packets 7.5 Oz",
+ "offers": [
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$13.79",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/815709022716"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$14.96",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/815709022716"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$13.35",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/815709022716"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$13.52",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/815709022716"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$12.55",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/815709022716"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a38.39",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "815709022716",
+ "source_url": "fixture://815709022716",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

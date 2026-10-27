@@ -1,0 +1,19 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "I And Love And You Bully Stix Dog Chews Free Ranger 5 Count (Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$67.11",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/818336010002"
+  }
+ ],
+ "http_status": 200,
+ "upc": "818336010002",
+ "source_url": "fixture://818336010002",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

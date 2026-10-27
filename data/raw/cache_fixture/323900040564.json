@@ -1,0 +1,10 @@
+{
+ "lookup_status": "ok_no_offers",
+ "title": "Vicks Vapopatch Wearable Aroma Patches",
+ "offers": [],
+ "http_status": 200,
+ "upc": "323900040564",
+ "source_url": "fixture://323900040564",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

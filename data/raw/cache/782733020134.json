@@ -1,0 +1,37 @@
+{
+ "title": "Tasty Bite Coconut Squash Dal 10oz - Creamy coconut squash curry",
+ "brand": "Tasty Bite",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "31.16",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::36.05 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t22313z2z29484v2&tid=1&seq=1793093660&plt=3360e51a05b80bd11fb9b29a8cfa8c23"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "6.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "6.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03x2632313639474s2&tid=1&seq=1793093660&plt=6c1b7894717469248ead0adc3cd8c823"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "48.55",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2f444y2z2&tid=1&seq=1793093660&plt=6b9bd89cd2b9a9f79f260783e9ae6d71"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=782733020134",
+ "lookup_status": "ok_offers",
+ "upc": "782733020134",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:34:19+00:00"
+}

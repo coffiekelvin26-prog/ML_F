@@ -1,0 +1,125 @@
+{
+ "title": "Larabar Peanut Butter Cookie Fruit & Nut Bar",
+ "brand": "LARABAR",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "1.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.49 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x253t2134394a4t2&tid=1&seq=1793092566&plt=6ed682795c6da4f7193e5cdcb55c8bdc"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "34.94",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.95",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p213w2x2239444r2&tid=1&seq=1793092566&plt=22c8feab07beb1bb28c1930b90463188"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "40.71",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.10 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2y2z2z253a454&tid=1&seq=1793092566&plt=80e6baa633be882b9d5d4802fcc013b7"
+  },
+  {
+   "store_raw": "Meijer",
+   "price_raw": "22.82",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q2z21313x284d4&tid=1&seq=1793092566&plt=ede7aa5613b1f085f4fe653338a1dd03"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "33.53",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2r25323y223a444&tid=1&seq=1793092566&plt=1f7f61d8501f16ba7647ad0657b6dae1"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "30.98",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p223y21363e4c4&tid=1&seq=1793092566&plt=4fcef954af33f21303d475c41578ad7b"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "24.32",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213y203z2d484&tid=1&seq=1793092566&plt=13c0adc562e82c84f322d086dc7e7ad0"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "42.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2r26313z2337494&tid=1&seq=1793092566&plt=4895708de14ccbef1f675c2217fbaaf1"
+  },
+  {
+   "store_raw": "Albertsons",
+   "price_raw": "0",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q23303w263d464r2&tid=1&seq=1793092566&plt=e11bb528823f8cc2ea5488cef0f7083d"
+  },
+  {
+   "store_raw": "Pricefalls.com",
+   "price_raw": "41.05",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q25313z20364d4q2&tid=1&seq=1793092566&plt=c52c72d28739f4c8b1b6aeb6c2903e6f"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "2.39",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w213y2e474s2&tid=1&seq=1793092566&plt=2de9bef459376b4effc1fc26d089b48f"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "15.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p203u243y2a4a4u2&tid=1&seq=1793092566&plt=a0d2763911e752e1c46c7a9cde3c9101"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "31.23",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w233z2v253b474v2&tid=1&seq=1793092566&plt=f21856f4e5ed1c0decf1ee5b86dedced"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "53.24",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d4a4w2u2&tid=1&seq=1793092566&plt=7140aaa05192654a00a2ad7a50eb0dc2"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=021908509167",
+ "lookup_status": "ok_offers",
+ "upc": "021908509167",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:16:05+00:00"
+}

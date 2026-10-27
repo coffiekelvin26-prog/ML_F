@@ -1,0 +1,77 @@
+{
+ "title": "Stash Ginger Fire Chai Herbal Tea Bags  18 Ct  1.2 oz",
+ "brand": "Stash Tea",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "20.29",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0.01",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2x2431343436474z2&tid=1&seq=1793093242&plt=c07cbd0f155400e7818d001c3a919d23"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "32.63",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.96 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2w213v22313d444s2&tid=1&seq=1793093242&plt=6035c44118495e0b621eb470ffba86e8"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "7.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2330343238494y2&tid=1&seq=1793093242&plt=3cb4a56e8687f105532f37eaf3093ba0"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "4.57",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2x263031363a474t2&tid=1&seq=1793093242&plt=8efd6273c2d23b9dacc93f06205faefd"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "8.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "32.49",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2v223z21353e4b4w2&tid=1&seq=1793093242&plt=c499cb727543b358726b0648584815a7"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "3.28",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s223z2434374d4r2&tid=1&seq=1793093242&plt=91c2f27f37bf9020e75d407193f14475"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "20.66",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w253w2x26384a4x2&tid=1&seq=1793093242&plt=a2307131821a868e6a127c54fb53536f"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "4.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2z2x2a494z2&tid=1&seq=1793093242&plt=52c3d78c6b0b685d86220ed17f77f96d"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=077652082197",
+ "lookup_status": "ok_offers",
+ "upc": "077652082197",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:27:21+00:00"
+}

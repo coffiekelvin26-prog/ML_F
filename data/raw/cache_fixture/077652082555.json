@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Stash Tea Black Tea Peach",
+ "offers": [
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$5.08",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/077652082555"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$5.71",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/077652082555"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$5.23",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/077652082555"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$5.89",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/077652082555"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$5.23",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/077652082555"
+  }
+ ],
+ "http_status": 200,
+ "upc": "077652082555",
+ "source_url": "fixture://077652082555",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

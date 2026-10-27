@@ -1,0 +1,27 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Fieldtrip Sweet And Spicy Barbecue Beef Jerky 2.2 Oz(Case Of 9)",
+ "offers": [
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$43.19",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/854966005018"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$46.26",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/854966005018"
+  }
+ ],
+ "http_status": 200,
+ "upc": "854966005018",
+ "source_url": "fixture://854966005018",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

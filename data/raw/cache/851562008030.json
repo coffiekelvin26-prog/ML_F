@@ -1,0 +1,61 @@
+{
+ "title": "SkinnyDipped  Lemon Bliss Almonds  3.5 oz",
+ "brand": "SkinnyDipped",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "3.96",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q253y2w2y2e484y2&tid=1&seq=1793093957&plt=a468fdd7a19f558db34d071ba47f8f8a"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "55.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::8.19 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03o2y2u23363c484v2&tid=1&seq=1793093957&plt=c85c7cf34ae60571bef0bd50f84cb6d2"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "4.94",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s253y2z2x29464z2&tid=1&seq=1793093957&plt=768c5e9a72026e7a37469fd8e520a309"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "5.29",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2u223z2335384d4y2&tid=1&seq=1793093957&plt=b89f8ae653978b9372482d779bcee972"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "4.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w21353d484z2&tid=1&seq=1793093957&plt=df35b48ff978fedf9129fe1c2cb11f4a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "90",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b464v2u2&tid=1&seq=1793093957&plt=2038e710b48022d46ff91e27158d0412"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=851562008030",
+ "lookup_status": "ok_offers",
+ "upc": "851562008030",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:39:16+00:00"
+}

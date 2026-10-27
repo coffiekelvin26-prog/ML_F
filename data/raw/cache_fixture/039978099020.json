@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Bobs Red Mill Peanut Butter Banana And Oats Bob's Bar 1.76 Oz(Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$57.26",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/039978099020"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$293.72",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/039978099020"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a334.32",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "039978099020",
+ "source_url": "fixture://039978099020",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

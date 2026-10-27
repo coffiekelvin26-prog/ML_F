@@ -1,0 +1,109 @@
+{
+ "title": "Nature s way umcka coldcare day + night packets  lemon-citrus and honey-lemon  12 ct",
+ "brand": "Nature s Way",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "12.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u233t2y2537464y2&tid=1&seq=1793093088&plt=3e2b7f4a6fe6e8236d6a59aacb060889"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "16.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2z2x2w2x274a4r2&tid=1&seq=1793093088&plt=bbabe10fb23f87dc24810b96da332b20"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "18.1",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::7.64 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2w243x2x2139474q2&tid=1&seq=1793093088&plt=b5cc58e8fe0aa19cdb05b802bb0802d5"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "15.89",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p263t24343d4c4r2&tid=1&seq=1793093088&plt=d895819aedc4196d6d4ce0eb14eb5309"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "7.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u2z203x2z2b4a4v2&tid=1&seq=1793093088&plt=9e180da553e57ea376758707635fe756"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "9.37",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2v2w233e474r2&tid=1&seq=1793093088&plt=10f67af245e0b67394e206c100123d12"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "24.97",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2w203v223637454y2&tid=1&seq=1793093088&plt=33430c56b475741ba2c38f683873906e"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "9.98",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2o2y2x223637484s2&tid=1&seq=1793093088&plt=b667b4261f9c838e1924cf41b3de9822"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "9.16",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s233t2v2z29454v2&tid=1&seq=1793093088&plt=3c55c30c35224ea68d0ab05ee07962f9"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "36.25",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w25323x2x27494w2&tid=1&seq=1793093088&plt=d627ddc7b42b3bf4c4d2ae2015b54b58"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "14.24",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z2231394a4w2&tid=1&seq=1793093088&plt=9bce369686f763c8006396180629e461"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "9.37",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2y243e4d4x2&tid=1&seq=1793093088&plt=d5f15977967eb815622e5e96fdbbb719"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=033674106013",
+ "lookup_status": "ok_offers",
+ "upc": "033674106013",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:24:47+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "title": "ORGANIC LIGHTLY SALTED BROWN RICE, BASIL AND THYME PUFFED GRAIN CAKES, BASIL & THYME",
+ "brand": "Lundberg Family Farms",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "35.23",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.35 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2r2y2z213638444r2&tid=1&seq=1793093209&plt=3c962aa14bd6eb2588b7d7c18526fafc"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "40.98",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2v223030303d4b4y2&tid=1&seq=1793093209&plt=69c24122b5f9bfb32e5b9d1eebd4738e"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "42.87",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d444x2t2&tid=1&seq=1793093209&plt=830b0cf3b18e2a8f0b13040794637487"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=073416558403",
+ "lookup_status": "ok_offers",
+ "upc": "073416558403",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:26:48+00:00"
+}

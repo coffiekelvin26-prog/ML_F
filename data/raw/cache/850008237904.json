@@ -1,0 +1,29 @@
+{
+ "title": "JOJO's Dark Chocolate Covered Pretzels - 3oz",
+ "brand": "JOJO'S",
+ "offers": [
+  {
+   "store_raw": "Target",
+   "price_raw": "5.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23o263y203x2d484x2&tid=1&seq=1793093858&plt=b5887da2b3d2e49dad23e4b73ba9c1f1"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "55.85",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203b494z2t2&tid=1&seq=1793093858&plt=19567bdb1475317807f1136570f2c36e"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=850008237904",
+ "lookup_status": "ok_offers",
+ "upc": "850008237904",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:37:37+00:00"
+}

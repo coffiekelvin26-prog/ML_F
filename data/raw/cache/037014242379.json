@@ -1,0 +1,117 @@
+{
+ "title": "BOLD + SILKY DARK CHOCOLATE",
+ "brand": "Endangered Species Chocolate",
+ "offers": [
+  {
+   "store_raw": "Staples",
+   "price_raw": "48.29",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2x263t21363&tid=1&seq=1793093132&plt=afa489886b7b1a648dccb38735980ffa"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "53.44",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::12.57 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o23303x2y2c4d4&tid=1&seq=1793093132&plt=58c57bd055ccfdd93a9d007a790ae5dd"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "3.02",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2r213x223z2e444&tid=1&seq=1793093132&plt=ffda2f060e0143a0624381b4cdf28ff4"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "40.81",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2q263x20363d494&tid=1&seq=1793093132&plt=ed6a7cfae75db791ea7013e78c5c6c68"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "30.4",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z203z2e474u2&tid=1&seq=1793093132&plt=b2cd6867923010240c0113515b35cd2a"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "12.48",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "2.0",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u243033353a464t2&tid=1&seq=1793093132&plt=b890cb6ad535f4cedac626797bc51b9b"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "34.27",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.95 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2p23303y223c444s2&tid=1&seq=1793093132&plt=481f2d5bd5f252d67bb3c57556ff5d63"
+  },
+  {
+   "store_raw": "Albertsons",
+   "price_raw": "0",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q23303x2339494t2&tid=1&seq=1793093132&plt=247835a2c21f8b6e8b11ba569278586f"
+  },
+  {
+   "store_raw": "Pricefalls.com",
+   "price_raw": "52.95",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q253x233y2e4d4y2&tid=1&seq=1793093132&plt=752eb3d1d523b5ab9389870cf8f78961"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "3.4",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s22303w253a444t2&tid=1&seq=1793093132&plt=1dbf233ce7103183d2831a255a0d68d1"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "38.89",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w24323w253e474q2&tid=1&seq=1793093132&plt=b07f9a433eb679fb17b067dc7e1f53d5"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "47.29",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:15.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2o2y2w203136464q2&tid=1&seq=1793093132&plt=50db1b707a915301d2a558e9c063061c"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "74.2",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z27444q203&tid=1&seq=1793093132&plt=61139c9adaf735bd6cbd5f3e6f081dc1"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=037014242379",
+ "lookup_status": "ok_offers",
+ "upc": "037014242379",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:25:31+00:00"
+}

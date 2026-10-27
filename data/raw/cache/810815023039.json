@@ -1,0 +1,53 @@
+{
+ "title": "Honey Stinger Organic Vanilla Mini Energy Waffle - 18ct",
+ "brand": "Honey Stinger",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "12.24",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::8.09 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2p2y2y2x213f444v2&tid=1&seq=1793093737&plt=436f5fc17e45971e71b1385fd7042fec"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "8.8",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q25323y2336444u2&tid=1&seq=1793093737&plt=e85eec42808c2cf5e2b7fc4ad9e1a6a8"
+  },
+  {
+   "store_raw": "Eastern Mountain Sports",
+   "price_raw": "7.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23p2z2y2w253d444q2&tid=1&seq=1793093737&plt=294bb62173ec76c24abc6bcd0fa81532"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "6.39",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s213z2y23384a4x2&tid=1&seq=1793093737&plt=2c19cbf362f867c0cb72149d4e9b6a2f"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "60",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d474x223&tid=1&seq=1793093737&plt=42bb8643130f7b763f18c044c371c7bf"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=810815023039",
+ "lookup_status": "ok_offers",
+ "upc": "810815023039",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:35:36+00:00"
+}

@@ -1,0 +1,45 @@
+{
+ "title": "Torani Puremade Crml Zs Syrup 375 ml - Pack Of 4",
+ "brand": "Torani",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "27.61",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::10.81 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03t253t203y294b4w2&tid=1&seq=1793093275&plt=ae308bb621952a25c703eae413525fdd"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "21.43",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z2z2637484r2&tid=1&seq=1793093275&plt=490ef8c0246b38dc3ad5ac71ad31cb72"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "54.88",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13v2631333z2e494s2&tid=1&seq=1793093275&plt=20f43a2f9d037b0482c1f49b3a5dcc4a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "41.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2d474q2u2&tid=1&seq=1793093275&plt=c7c74aaf29e2836555dfa98743445eea"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=089036435055",
+ "lookup_status": "ok_offers",
+ "upc": "089036435055",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:27:54+00:00"
+}

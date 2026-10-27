@@ -1,0 +1,109 @@
+{
+ "title": "Vicks Sinex Severe LiquiCaps  All-in-One Sinus Relief  over-the-Counter Medicine  24 Ct",
+ "brand": "Vicks",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "12.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p26323w2x2b4d4y2&tid=1&seq=1793093363&plt=26867f7a39094da512f62929e92f1b2e"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "9.09",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0.01",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q233t2v233e4a4z2&tid=1&seq=1793093363&plt=0ee21bebd7f23563ec2bab0ec2cee04a"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o2z2y243x2a4a4w2&tid=1&seq=1793093363&plt=e0252a120f086851ce63ad7acb0a5462"
+  },
+  {
+   "store_raw": "Kmart",
+   "price_raw": "8",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2x253w2w203b4c4u2&tid=1&seq=1793093363&plt=8838bd2ec0ea9a47a3489044bc94d6bd"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "18.25",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2r2z2u21353e494x2&tid=1&seq=1793093363&plt=cba3d6c796d0a7f954da89f912426db9"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "7.23",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2x2630323z2d484v2&tid=1&seq=1793093363&plt=2c740b7ccbc62737a24188591eb108a1"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "6.47",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2w233x2x2y294a4v2&tid=1&seq=1793093363&plt=36485f7ae219c4e63d78b0ff87766215"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "8.44",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2u223v213536454q2&tid=1&seq=1793093363&plt=740338807f0fe30c0b334dac215ef7ed"
+  },
+  {
+   "store_raw": "Shopko",
+   "price_raw": "10.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "8.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2w25303135364b4r2&tid=1&seq=1793093363&plt=4d42a82107d34061b0c0781ae0524a95"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "11.29",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w2z243e4a4q2&tid=1&seq=1793093363&plt=f0051a0c7722b1671168afa17eedd769"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "8.44",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s22313z2z28474w2&tid=1&seq=1793093363&plt=cdab4b01f922d1ff16c18193bd7c1d5e"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "10.12",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2y2c494s2v2&tid=1&seq=1793093363&plt=155ef50ee3bb484d29d3008ff8146774"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=323900023277",
+ "lookup_status": "ok_offers",
+ "upc": "323900023277",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:29:22+00:00"
+}

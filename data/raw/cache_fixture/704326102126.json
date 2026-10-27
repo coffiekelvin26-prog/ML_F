@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Tints of Nature Permanent Hair Color 4CH Rich Chocolate Brown 4.4 Oz",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$9.39",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/704326102126"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$8.93",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/704326102126"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$57.64",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/704326102126"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$10.20",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/704326102126"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$9.60",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/704326102126"
+  }
+ ],
+ "http_status": 200,
+ "upc": "704326102126",
+ "source_url": "fixture://704326102126",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

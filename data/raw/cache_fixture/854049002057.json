@@ -1,0 +1,8 @@
+{
+ "lookup_status": "not_found",
+ "http_status": 404,
+ "upc": "854049002057",
+ "source_url": "fixture://854049002057",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

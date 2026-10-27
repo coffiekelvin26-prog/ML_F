@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Wiley's Finest Catch Free Full Spectrum Omega 3 60 Softgels",
+ "offers": [
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$21.54",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/857188004661"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$22.50",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/857188004661"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$21.99",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/857188004661"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$20.15",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/857188004661"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$17.75",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/857188004661"
+  }
+ ],
+ "http_status": 200,
+ "upc": "857188004661",
+ "source_url": "fixture://857188004661",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

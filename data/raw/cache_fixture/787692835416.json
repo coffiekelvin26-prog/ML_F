@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Lenny And Larry's Cookie Pnut Choc Comp 4 Oz(Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$350.59",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/787692835416"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$58.56",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/787692835416"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$70.04",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/787692835416"
+  }
+ ],
+ "http_status": 200,
+ "upc": "787692835416",
+ "source_url": "fixture://787692835416",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

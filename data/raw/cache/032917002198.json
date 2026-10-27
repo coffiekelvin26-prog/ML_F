@@ -1,0 +1,117 @@
+{
+ "title": "Traditional Medicinals Organic Nighty Night Valerian Herbal Tea - 16ct: Non-Caffeinated, Gluten-Free",
+ "brand": "Traditional Medicinals",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "22.82",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0.01",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2y2t2y253c464u2&tid=1&seq=1793093077&plt=83f1b671f47b7a774cce7f5be3e13407"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "38.9",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::12.98 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o243z22303c454&tid=1&seq=1793093077&plt=73927a1af65d1528b93644597b7e6062"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "36.88",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2r2z223y213a484&tid=1&seq=1793093077&plt=74d3386de8a888aa8f1f04ef977a55fd"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "36.44",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o203u2z243e4c4&tid=1&seq=1793093077&plt=88691b45683c96c4564a4bc93c8174be"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "4.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u253u2v2x284b4t2&tid=1&seq=1793093077&plt=6a2a2e8a5b6a16b5926fd8e9626ecc03"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "4.89",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2v2w2637484r2&tid=1&seq=1793093077&plt=ece4b2fa26a2bba3d42361906517428e"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "5.88",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13t243u24333b464&tid=1&seq=1793093077&plt=931533e3fd41656e65b7c8aad7dddca3"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "5.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23p243t2y2z29484&tid=1&seq=1793093077&plt=46300ec0f1a6d3e46c0f241437998b34"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "29.46",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.95 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2p23303y233a484z2&tid=1&seq=1793093077&plt=a7b40ba85f9d7da0b131152773c97cb9"
+  },
+  {
+   "store_raw": "Pricefalls.com",
+   "price_raw": "30.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q253v2z2x294b4w2&tid=1&seq=1793093077&plt=410797cbf87a9f5ad49f72961d5d9797"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "15.11",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w24323w2338454z2&tid=1&seq=1793093077&plt=1dfa2414262aa80f8a96989cdcde2433"
+  },
+  {
+   "store_raw": "The Green Life",
+   "price_raw": "37.26",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2x2y2z2136374a4y2&tid=1&seq=1793093077&plt=9c152e87e94cdadd87b74ecbb31d083c"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "7.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2y253b464s2&tid=1&seq=1793093077&plt=5d2ef650b28ed5ba363207daa9bc25c2"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=032917002198",
+ "lookup_status": "ok_offers",
+ "upc": "032917002198",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:24:36+00:00"
+}

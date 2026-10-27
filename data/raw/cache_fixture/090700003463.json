@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Herb Pharm Maca 1 Oz",
+ "offers": [
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$10.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/090700003463"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$12.85",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/090700003463"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a37.11",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "090700003463",
+ "source_url": "fixture://090700003463",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

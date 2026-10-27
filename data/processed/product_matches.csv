@@ -1,0 +1,101 @@
+upc,web_title,lookup_status,match_confidence,match_score,pack_relation,price_divisor,match_notes
+018787980019,Dr. Bronner s  Organic Hair Creme  Lavender Coconut  6 fl oz (177 ml),ok_offers,high,1.0,same,1,
+021908115276,Larabar Lemon Bar  Gluten Free Vegan Fruit & Nut Bar  1.6 oz Bars  6 Ct,ok_offers,low,0.4,size_mismatch,8,"catalog is a case of 8; compared per unit (documented assumption); oz differs (catalog 9.6, web 1.6)"
+021908509167,Larabar Peanut Butter Cookie Fruit & Nut Bar,ok_offers,medium,0.6,catalog_case_vs_web_single,16,catalog is a case of 16; compared per unit (documented assumption)
+028400564632,Stacy’s No Artificial Colors or Flavors Sea Salt Pita Chips Bag  7.33 oz,ok_offers,low,0.4,catalog_case_vs_web_single,12,catalog is a case of 12; compared per unit (documented assumption); brand not found in web title
+030985004830,Derma E Anti-Wrinkle Face Scrub  4 Oz,ok_offers,medium,0.7,same,1,
+030985019759,Derma E Hydrating Eye Cream with Hyaluronic Acid & Green Tea  0.5 Oz,ok_offers,high,0.84,same,1,
+030985081008,Derma E Scar Gel  Reduce Scar Appearance  Vegan Skin Care  2 oz,ok_offers,high,1.0,same,1,
+030985087505,derma-e Thickening Shampoo - 10 fl oz,ok_offers,high,1.0,same,1,
+031604013585,Nature Made Potassium Gluconate 550 mg Tablets  Dietary Supplement  100 Count,ok_offers,high,1.0,same,1,
+032917001542,Traditional Medicinals Echicancea Plus Elderberry Tea Bags - 16ct,ok_offers,high,0.84,same,1,
+032917002198,"Traditional Medicinals Organic Nighty Night Valerian Herbal Tea - 16ct: Non-Caffeinated, Gluten-Free",ok_offers,high,1.0,same,1,
+033674106013,Nature s way umcka coldcare day + night packets  lemon-citrus and honey-lemon  12 ct,ok_offers,medium,0.68,same,1,
+033674146101,Nature s Way Fenugreek Seed  Promotes Healthy Lactation*  Vegan  180 Capsules,ok_offers,high,1.0,same,1,
+033674158456,Nature s Way Umcka Cold+Flu Elderberry Syrup  Homeopathic  Shortens Colds  Phenylephrine-Free  4 Oz,ok_offers,high,1.0,same,1,
+033674160008,Nature s Way Red Clover Blossom / Herb 400 mg Non-GMO Project & Tru-ID? Certified 100 Ct,ok_offers,high,1.0,same,1,
+037014242379,BOLD + SILKY DARK CHOCOLATE,ok_offers,low,0.3,catalog_case_vs_web_single,12,catalog is a case of 12; compared per unit (documented assumption); brand not found in web title
+039978022950,WHITE POPCORN,ok_offers,medium,0.67,same,1,brand not found in web title
+039978099020,"PEANUT BUTTER BANANA & OATS BOB'S BETTER BAR, PEANUT BUTTER BANANA & OATS",ok_offers,medium,0.7,catalog_case_vs_web_single,12,catalog is a case of 12; compared per unit (documented assumption); brand not found in web title
+041390017667,2304409 10 fl oz Sesame Oil - Pack of 12,ok_offers,high,0.8,same,1,brand not found in web title
+051381911058,Aura Cacia Pure Essential Oil Bergamot - 0.5 fl oz Essential Oils,ok_offers,high,0.92,same,1,
+051381911249,Aura Cacia  Essential Oil Lemon  0.5 OZ,ok_offers,high,0.84,same,1,
+051494101049,MegaFood Women s One Daily Multivitamin - Iron  B Vitamins  Vitamins C & D3 - 60 Servings,ok_offers,high,0.9,same,1,
+073416558403,"ORGANIC LIGHTLY SALTED BROWN RICE, BASIL AND THYME PUFFED GRAIN CAKES, BASIL & THYME",ok_offers,low,0.59,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption); brand not found in web title
+075609037696,Olay Regenerist Micro-Sculpting Serum  Face Moisturizer  Reduces Fine Lines & Wrinkles  All Skin  1.7 fl oz,ok_offers,high,1.0,same,1,
+076280627541,Solaray Monolaurin 500 mg Immune System Support | From Coconuts | Helps Maintain Healthy Gut Flora | 60CT,ok_offers,high,1.0,same,1,
+077652082197,Stash Ginger Fire Chai Herbal Tea Bags  18 Ct  1.2 oz,ok_offers,high,1.0,same,1,
+077652082555,Stash Tea Peach Black Tea  20 Ct  1.3 Oz,ok_offers,high,1.0,same,1,
+083000265945,Turmeric and Ginger 90 v-caps (extractacaps),ok_offers,high,0.8,same,1,brand not found in web title
+089036435055,Torani Puremade Crml Zs Syrup 375 ml - Pack Of 4,ok_offers,high,1.0,same,1,
+090700000967,Herb Pharm Mullein Blend 1 fl oz Liq,ok_offers,high,1.0,same,1,
+090700003463,Herb Pharm Herb Pharm Maca  1 oz,ok_offers,high,1.0,same,1,
+090800000638,Clove  1 fl oz (30 ml)  Herb Pharm,ok_offers,high,1.0,same,1,
+305730150200,Advil Pain Reliever/Fever Reducer Tablets - Ibuprofen (NSAID) - 24ct,ok_offers,high,0.93,same,1,
+305730169899,Advil Liqui-Gels Pain Reliever/Fever Reducer Liquid Filled Capsules - Ibuprofen (NSAID) - 160ct,ok_offers,high,0.93,same,1,
+306969309094,Boiron SleepCalm Kids Liquid Dose Melatonin-Free  Homeopathic Medicine for Sleep Relief  Calms Restless Sleep  15 Liquid Doses,ok_offers,high,1.0,same,1,
+323900014251,"Vicks NyQuil, Nighttime Cold & Flu Symptom Relief, Relives Aches, Fever, Sore Throat, Sneezing, Runny Nose, Cough, 8 Fl Oz, Cherry Flavor",ok_offers,high,0.92,same,1,
+323900023277,Vicks Sinex Severe LiquiCaps  All-in-One Sinus Relief  over-the-Counter Medicine  24 Ct,ok_offers,high,1.0,same,1,
+323900040236,Vicks Children s Nighttime Cough & Congestion Relief  over-the-Counter Medicine  6 fl oz,ok_offers,high,0.84,same,1,
+323900040502,"Vicks VapoCOOL Sore Throat Lozenges - 16ct: Benzocaine 15mg, Cold & Flu Treatment",ok_offers,high,0.92,same,1,
+323900040564,"Vicks VapoPatch Adult Patches - Menthol - 5ct: Cold, Cough Or Flu Treatment",ok_offers,high,0.8,same,1,
+323900041370,Vicks VapoBath Vapor Crystals - 15oz,ok_offers,medium,0.73,same,1,
+323900041509,Vicks Sinex Saline Nasal Spray Ultra Fine Mist - 5oz,ok_offers,high,1.0,same,1,
+323900043312,DayQuil Severe Liquicaps Medicine and Super C Daily Supplement Tablet Convenience Pack  26 Ct,ok_offers,low,0.57,same,1,brand not found in web title
+612322030032,"NAIRN'S, OATMEAL GRAHAMS",ok_offers,low,0.43,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption); brand not found in web title
+620133003251,"KINNIKINNICK FOODS, WAFERS, VANILLA",ok_offers,medium,0.7,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption)
+627987825770,,not_found,none,,unknown,1,no web title
+631723203876,Divina 385895 8.5 oz Peruvian Pepper Jam - Pack of 12,ok_offers,high,1.0,same,1,
+636874040837,Everyone 3-in-1 Lotion Coconut and Lemon 32 Oz,ok_offers,high,0.8,same,1,brand not found in web title
+636874220024,Everyone 3-in-1 Soap for Kids Orange Squeeze 32 oz.,ok_offers,high,0.8,same,1,brand not found in web title
+637792950109,Tea Tree Therapy Anti Fungal Serum,ok_offers,high,1.0,same,1,
+658010113809,Garden of Life Vitamin Code Vitamin B Complex  60 Capsules,ok_offers,high,0.9,same,1,
+661176010110,Naturtint 7G Golden Blonde Permanent Hair Color  1 Pack (Packaging May Vary),ok_offers,low,0.4,size_mismatch,1,"oz differs (catalog 5.07, web 0.247)"
+666248080015,Herbatint Haircolor Application Kit - 4 per case.,ok_offers,high,0.9,catalog_case_vs_web_single,4,catalog is a case of 4; compared per unit (documented assumption)
+675625371073,SPROUTED ROLLED OATS,ok_offers,medium,0.6,catalog_case_vs_web_single,4,catalog is a case of 4; compared per unit (documented assumption); brand not found in web title
+704326102126,Tints of Nature Permanent Color 4CH Rich Chocolate Brown 4.4 oz Box,ok_offers,high,0.87,same,1,
+729906119448,"COUNTRY CHOICE, OATS,OVEN TOASTED, QUICK",ok_offers,low,0.46,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption); brand not found in web title
+733739005274,Now Foods Inositol Powder Vegetarian 4 oz Powder,ok_offers,high,1.0,same,1,
+733739023148,SUNFLOWER LECITHIN PURE POWDER,ok_offers,high,0.8,same,1,brand not found in web title
+733739075703,NOW Essential Oils  Orange Oil  Uplifting Aromatherapy Scent  Cold Pressed  100% Pure  Vegan  Child Resistant Cap  1-Ounce,ok_offers,high,0.8,same,1,brand not found in web title
+733739076045,NOW Essential Oils  Cheer Up Buttercup! Oil Blend  Uplifting Aromatherapy Scent  Blend Pure Citrus Essential Oils  Vegan  Child Resistant Cap  1-Ounce,ok_offers,high,0.8,same,1,brand not found in web title
+764302122326,Nubian Heritage Patchouli And Buriti - Soap - 2.25 Oz.,ok_offers,medium,0.73,same,1,
+764302130109,Nubian Heritage Moisturizing Body Wash Raw Shea Butter for Dry Skin Paraben-Free  13 oz,ok_offers,medium,0.76,same,1,
+782733000396,Tasty Bite Madras Lentil 3 Bean  Organic-10 oz,ok_offers,high,0.8,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption)
+782733020134,Tasty Bite Coconut Squash Dal 10oz - Creamy coconut squash curry,ok_offers,high,0.8,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption)
+787692835416,"PEANUT BUTTER CHOCOLATE CHIP BAKED NUTRITION COOKIE, PEANUT BUTTER CHOCOLATE CHIP",ok_offers,low,0.4,catalog_case_vs_web_single,12,catalog is a case of 12; compared per unit (documented assumption); brand not found in web title
+790011030041,Jarrow Formulas Saccharomyces Boulardii + MOS Enhanced Support to the Intestinal Tract*  90 Veggie Caps,ok_offers,high,0.9,same,1,
+790011150374,Jarrow Formulas Acetyl L-Carnitine  Antioxidant Protection for the Brain  500 mg  60 Capsules,ok_offers,high,1.0,same,1,
+792850646995,Burt s Bees Honey & Grapeseed Hand Cream  2.6 Ounce Tube,ok_offers,high,0.8,same,1,brand not found in web title
+792850649316,Burt s Bees - Gel mask,ok_offers,low,0.5,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption); brand not found in web title
+810063343088,Death Wish Coffee  Organic and Fair Trade  Espresso Roast  Ground Coffee  9oz,ok_offers,high,0.9,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption)
+810815023039,Honey Stinger Organic Vanilla Mini Energy Waffle - 18ct,ok_offers,medium,0.66,catalog_case_vs_web_single,5,catalog is a case of 5; compared per unit (documented assumption)
+811452031319,Tosi Snacks Cashew Coconut Organic Bars - 6g Protein - 5oz/5pk,ok_offers,low,0.4,size_mismatch,1,"pack size differs (catalog x6, web x5); oz differs (catalog 4.0, web 5.0)"
+812281010407,One With Nature Dead Sea Minerals Triple Milled Bar Soap - Eucalyptus.,ok_offers,high,0.92,same,1,
+813424022776,Acure Ultra Hydrating Shampoo - 8 fl oz,ok_offers,high,0.9,same,1,
+815367010124,"PETER RABBIT ORGANICS, PUMPKIN TREE, ORGANIC FRUIT SNACK, MANGO, BANANA AND ORANGE",ok_offers,high,0.8,catalog_case_vs_web_single,10,catalog is a case of 10; compared per unit (documented assumption)
+815709022716,"Brain Octane Premium C8 MCT Oil Single Serve Packets from Non-GMO Coconuts, Flavorless, 14g MCTs, Bulletproof Keto Supplement, Sustained Energy, Appetite Control, Physical Energy, Non-GMO, Vegan (B076N6XLQ4)",ok_offers,low,0.4,size_mismatch,1,"oz differs (catalog 7.5, web 0.494)"
+817810012198,The Honest Company Refresh Conditioning Detangler - Citrus Vanilla - 4 fl oz,ok_offers,high,0.93,same,1,
+818336010002,I and love and you  Free Ranger Dog Chews  Beef Bully Stix  3.5 Oz  12 Inch,ok_offers,high,0.9,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption)
+818336010170,I And Love And You - Grain Free Dog Food Beef Booyah Stew - 13 oz.,ok_offers,high,0.83,catalog_case_vs_web_single,12,catalog is a case of 12; compared per unit (documented assumption)
+818336010194,I and love and you  - Cluckin  Good Stew Wet Dog Food - (12) 13 oz Cans,ok_offers,high,0.9,catalog_case_vs_web_single,12,catalog is a case of 12; compared per unit (documented assumption)
+842096152221,ALOHA Chocolate Chip Cookie Dough Plant-Based Protein Bars - 14g Protein - 9.88oz/5ct,ok_offers,medium,0.74,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption)
+850008237904,JOJO's Dark Chocolate Covered Pretzels - 3oz,ok_offers,low,0.5,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption); brand not found in web title
+850009682345,KHCH00396542 1.76 oz Krispi Nougat Keto Swedish Style Snack Bar,ok_offers,medium,0.62,catalog_case_vs_web_single,12,catalog is a case of 12; compared per unit (documented assumption); brand not found in web title
+850016813176,Three Wishes Gluten Free Strawberry Grain-Free Breakfast Cereal - 8.6oz,ok_offers,medium,0.77,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption)
+850026494310,Vital Proteins Chocolate Collagen Peptides Dietary Supplement - 13.5oz,ok_offers,high,1.0,same,1,
+850046077234,Naturverse Mushroom Immune Powder Capsules 90 VegCaps,ok_offers,high,1.0,same,1,
+850046077388,Naturverse Milk Thistle Powder Capsules Standardized 180 VegCaps,ok_offers,high,1.0,same,1,
+850046077616,Naturverse Brain Mushroom Support COG Powder Capsules 60 VegCaps,ok_offers,high,1.0,same,1,
+850056288293,California Naturals Super Moisture Conditioner - 16.5 fl oz,ok_offers,high,0.8,same,1,brand not found in web title
+850057449020,,not_found,none,,unknown,1,no web title
+851562008030,SkinnyDipped  Lemon Bliss Almonds  3.5 oz,ok_offers,medium,0.7,catalog_case_vs_web_single,10,catalog is a case of 10; compared per unit (documented assumption); brand not found in web title
+852605008567,FILLO'S Walking Tamales Bean Salsa Verde - 4oz,ok_offers,medium,0.7,catalog_case_vs_web_single,7,catalog is a case of 7; compared per unit (documented assumption); brand not found in web title
+854049002057,Acure Brightening Cleansing Gel - Citrus - 4 fl oz,ok_offers,high,1.0,same,1,
+854049002088,Acure Brightening Day Cream - 1.7 fl oz,ok_offers,high,1.0,same,1,
+854966005018,ALL NATURAL LOW FAT BEEF JERKY,ok_offers,low,0.46,catalog_case_vs_web_single,9,catalog is a case of 9; compared per unit (documented assumption); brand not found in web title
+856069005308,CRACKED BLACK PEPPER ALMOND FLOUR CRACKERS,ok_offers,medium,0.7,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption); brand not found in web title
+857188004661,Wileys Finest CatchFree Omega Full Spectrum 60 Softgel,ok_offers,medium,0.64,same,1,brand not found in web title
+858034006303,OG2 MK CHANA CHCKP KALE ( 6 X 10 OZ ),ok_offers,low,0.5,catalog_case_vs_web_single,6,catalog is a case of 6; compared per unit (documented assumption); brand not found in web title
+858551007388,,not_found,none,,unknown,1,no web title
+858872007692,"Unite, Baklava Protein Bar, 1.59 Oz (Case Of 12)",ok_offers,high,1.0,same,1,

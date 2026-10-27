@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Kinnikinnick Gluten Free Vanilla Wafers 6.3 Oz(Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$35.66",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/620133003251"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$39.72",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/620133003251"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$46.35",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/620133003251"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$35.73",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/620133003251"
+  }
+ ],
+ "http_status": 200,
+ "upc": "620133003251",
+ "source_url": "fixture://620133003251",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

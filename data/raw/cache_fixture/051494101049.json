@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "MegaFood Women's One Daily Multivitamins 60 Tabs",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$18.83",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/051494101049"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$18.81",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/051494101049"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$18.70",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/051494101049"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$21.93",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/051494101049"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a311.75",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "051494101049",
+ "source_url": "fixture://051494101049",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "title": "Burt s Bees - Gel mask",
+ "brand": "Burt s Bees",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "4.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s2330333y2b494v2&tid=1&seq=1793093715&plt=b7ecc78bb6e5ee01c6085ed45a843b98"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "12",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13x223z2y233f494q2&tid=1&seq=1793093715&plt=1aa59468628205c9d22f8d35a664be6b"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "3.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2r263z233037484y2&tid=1&seq=1793093715&plt=158ef017b437d8bb478dca71167242f6"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "4.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w203037494s2&tid=1&seq=1793093715&plt=b7b0df10c4091bc78893c1048b194c73"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "24.21",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v20364c4z2t2&tid=1&seq=1793093715&plt=fea6114b050931a0fabd536a64dc8054"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=792850649316",
+ "lookup_status": "ok_offers",
+ "upc": "792850649316",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:35:14+00:00"
+}

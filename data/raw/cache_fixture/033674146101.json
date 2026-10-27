@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Nature's Way Fenugreek Seed 180 Caps",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$28.56",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/033674146101"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$27.72",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/033674146101"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$23.57",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/033674146101"
+  }
+ ],
+ "http_status": 200,
+ "upc": "033674146101",
+ "source_url": "fixture://033674146101",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

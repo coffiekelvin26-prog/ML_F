@@ -1,0 +1,75 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Vicks Vapobath Bath Crystals Non-Medicated Salts",
+ "offers": [
+  {
+   "store_raw": "Target",
+   "price_raw": "$13.65",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/323900041370"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$15.51",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/323900041370"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$11.89",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/323900041370"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$13.42",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/323900041370"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$12.73",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/323900041370"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$13.21",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/323900041370"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$13.85",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/323900041370"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$12.80",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/323900041370"
+  }
+ ],
+ "http_status": 200,
+ "upc": "323900041370",
+ "source_url": "fixture://323900041370",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

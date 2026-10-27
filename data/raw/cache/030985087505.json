@@ -1,0 +1,45 @@
+{
+ "title": "derma-e Thickening Shampoo - 10 fl oz",
+ "brand": "derma e",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "11.64",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.10 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2u2631343x2a454t2&tid=1&seq=1793093044&plt=b92c0457a6bc2a9c0e26f8b40b66172d"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "14.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2r223t2x21374a4u2&tid=1&seq=1793093044&plt=6dd67eb72cbc536c3d4e0cec4216ae25"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "10.89",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2u243x2y2238444t2&tid=1&seq=1793093044&plt=a0821447d114482832b353b154afa37a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "10.36",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z274c4r2v2&tid=1&seq=1793093044&plt=76dce76be9ae111ce6765ece4b43b10f"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=030985087505",
+ "lookup_status": "ok_offers",
+ "upc": "030985087505",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:24:03+00:00"
+}

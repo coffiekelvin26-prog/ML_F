@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "I And Love And You Cluckin Good Stew Wet Dog Food 13 Oz(Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$99.05",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/818336010194"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$87.72",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/818336010194"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$46.12",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "818336010194",
+ "source_url": "fixture://818336010194",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

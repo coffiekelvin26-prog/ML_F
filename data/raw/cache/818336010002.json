@@ -1,0 +1,61 @@
+{
+ "title": "I and love and you  Free Ranger Dog Chews  Beef Bully Stix  3.5 Oz  12 Inch",
+ "brand": "I and Love and You",
+ "offers": [
+  {
+   "store_raw": "petco",
+   "price_raw": "16.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p253z2y213b4&tid=1&seq=1793093814&plt=21b46d9ef96f345f542811fc47ad24bd"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "45.25",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::6.10 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03s223t223x29474u2&tid=1&seq=1793093814&plt=3a939e66c2d8aea743f50608d0367027"
+  },
+  {
+   "store_raw": "PetCareRx",
+   "price_raw": "53.33",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2u243u2y243a4a4t2&tid=1&seq=1793093814&plt=d4a119caabc9cead8b2bc399fe12e5ff"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "32.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2r20323v263c4d4w2&tid=1&seq=1793093814&plt=da036a2b04c0f587485d7538cade97c9"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "28.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2w203w2y2437484x2&tid=1&seq=1793093814&plt=a1c480e434fc773ca1196b70cc500664"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "28.44",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s233w2z2339454r2&tid=1&seq=1793093814&plt=99baf2427c96ba0e270dfda0ab108f62"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=818336010002",
+ "lookup_status": "ok_offers",
+ "upc": "818336010002",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:36:53+00:00"
+}

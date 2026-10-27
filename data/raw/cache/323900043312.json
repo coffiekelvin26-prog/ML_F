@@ -1,0 +1,45 @@
+{
+ "title": "DayQuil Severe Liquicaps Medicine and Super C Daily Supplement Tablet Convenience Pack  26 Ct",
+ "brand": "Vicks",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "16.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s213y2433394a4r2&tid=1&seq=1793093429&plt=f0b87cc427ce073cd19aceaa5613f313"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "19.09",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03v2y223x253d4d4x2&tid=1&seq=1793093429&plt=7bab3e9000da9c085994d3048c628c1a"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "10.94",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s2z2x23323d494x2&tid=1&seq=1793093429&plt=9b86bc5f3abc7063a87edbbe2ded0668"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "16.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w2z223b454x2&tid=1&seq=1793093429&plt=283c7ce0289bc0e69dd75695cd022931"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=323900043312",
+ "lookup_status": "ok_offers",
+ "upc": "323900043312",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:30:28+00:00"
+}

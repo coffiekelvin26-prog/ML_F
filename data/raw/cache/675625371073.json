@@ -1,0 +1,69 @@
+{
+ "title": "SPROUTED ROLLED OATS",
+ "brand": "One Degree Organics",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "32.46",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::12.44 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2w243x2x213c4c4z2&tid=1&seq=1793093550&plt=940ca3e8cdbc11db45a31e76ee360ee7"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "33.77",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2t21303v213a454z2&tid=1&seq=1793093550&plt=4b2b27c03a44c4652a6d35fe29b5f8bb"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "17.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2v223y243438444w2&tid=1&seq=1793093550&plt=96816f8ce519b45b6d81543a367e6803"
+  },
+  {
+   "store_raw": "Shop.com",
+   "price_raw": "34.96",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::9.95 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2r2z223w243d484t2&tid=1&seq=1793093550&plt=e9f0ae584f9ee2e6b0dada1f0f10b5d6"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "51.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s2z2y2v233d4c4v2&tid=1&seq=1793093550&plt=60eef0119d85773cea8815b5ff5c376b"
+  },
+  {
+   "store_raw": "MassGenie",
+   "price_raw": "45.3",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2w2530313y274c4v2&tid=1&seq=1793093550&plt=c4e9df69dfa6bf49e1f1a356be32b0a2"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "49.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2c4c4v2t2&tid=1&seq=1793093550&plt=036d678725a6b9fe33ad00016fa8147b"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=675625371073",
+ "lookup_status": "ok_offers",
+ "upc": "675625371073",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:32:29+00:00"
+}

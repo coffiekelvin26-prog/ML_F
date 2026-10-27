@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Unite Baklava Protein Bar 1.59 Oz (Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "eBay",
+   "price_raw": "$51.79",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/858872007692"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$57.22",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/858872007692"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$64.35",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/858872007692"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$54.64",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/858872007692"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$57.73",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/858872007692"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$59.55",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/858872007692"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$52.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/858872007692"
+  }
+ ],
+ "http_status": 200,
+ "upc": "858872007692",
+ "source_url": "fixture://858872007692",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

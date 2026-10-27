@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Boiron SleepCalm Kids 0.034 Oz",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$5.76",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/306969309094"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$4.71",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/306969309094"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$2.55",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "306969309094",
+ "source_url": "fixture://306969309094",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

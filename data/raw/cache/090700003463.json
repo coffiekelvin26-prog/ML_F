@@ -1,0 +1,117 @@
+{
+ "title": "Herb Pharm Herb Pharm Maca  1 oz",
+ "brand": "Herb Pharm",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.49",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q203z243y2c4c4&tid=1&seq=1793093297&plt=d4bf01236b9900fe31e6128ed8c8608f"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "13.05",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p203u203x2a484z2&tid=1&seq=1793093297&plt=9bfd160e312a737b749aa617493eb617"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "14.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "7.68",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2z213w2x2d474&tid=1&seq=1793093297&plt=c56652d2bdb7afad4d7cd45ff9cf3f73"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "13.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2r253w2w2338454&tid=1&seq=1793093297&plt=66256b5cc7135108b4eb7de0e1d27077"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "14.14",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2t2y2t2v2y2c444&tid=1&seq=1793093297&plt=6ed06df7a1b1a26d7736b306a2e6bd41"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "10.29",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o213y23333b464&tid=1&seq=1793093297&plt=754d0f221904454302fec904d0c87270"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "13.59",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213z2v2x2d494&tid=1&seq=1793093297&plt=7bb9547fecf96e291be5b5165b5212b0"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "15.68",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2q253v2y25374a4y2&tid=1&seq=1793093297&plt=1191ab5a28eb88a1a049a9a5142b4863"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "8.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "7.25",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o243x2v22364a4w2&tid=1&seq=1793093297&plt=06b8d95fa974ad7bfee6632efdcf7810"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "19.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o253u2v2036494t2z2&tid=1&seq=1793093297&plt=2c9b08b160f66b0dcff76db720ff3f6d"
+  },
+  {
+   "store_raw": "Professional Supplement Center",
+   "price_raw": "14.5",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o243u21333b4d4u2&tid=1&seq=1793093297&plt=6feafce96df41a1a7b88bf3c62160d58"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "11.6",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p203u233y2d494w2&tid=1&seq=1793093297&plt=02af32b92ee5f8f5865add6c4064cf26"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "15.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2a474q2y2&tid=1&seq=1793093297&plt=ab2e7e827c79fe1dbbdf1a96939456c0"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=090700003463",
+ "lookup_status": "ok_offers",
+ "upc": "090700003463",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:28:16+00:00"
+}

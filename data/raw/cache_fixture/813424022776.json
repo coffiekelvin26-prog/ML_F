@@ -1,0 +1,67 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Acure Ultra Hydrating Argan Shampoo 8 oz",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$10.16",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/813424022776"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$7.97",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/813424022776"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$9.25",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/813424022776"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$9.75",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/813424022776"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$8.69",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/813424022776"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$10.50",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/813424022776"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$4.62",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "813424022776",
+ "source_url": "fixture://813424022776",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Vital Proteins Chocolate Collagen Peptides Dietary Supplement - 13.5oz",
+ "brand": "Vital Proteins",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "24.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03o2x2y23303d484x2&tid=1&seq=1793093891&plt=28261eadb671ece6cf06784889271dbb"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "32.11",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.10 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13r21303z2036494z2&tid=1&seq=1793093891&plt=1cdbf0204f837a974ca274ea8a988f17"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "19.97",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03v2z2u2v2638484z2&tid=1&seq=1793093891&plt=1b7a0776b430d6a0bfee8b1d71b4bbd8"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "19.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2x203v2x2z2d4d4x2&tid=1&seq=1793093891&plt=b5ddd1be95a563d1ce82eeb88847ea5f"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "27.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v213037444z2z2&tid=1&seq=1793093891&plt=714823734488d898cdd6bd95a0b44d68"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "26.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w20343c474w2&tid=1&seq=1793093891&plt=7e119e74bf51189c05ebf9fafe090a0f"
+  },
+  {
+   "store_raw": "Blain Farm & Fleet",
+   "price_raw": "21.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o213u233x27484u223&tid=1&seq=1793093891&plt=170c5a80b125be4b4de45981403a0581"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "29.51",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2036484u2z2&tid=1&seq=1793093891&plt=04b5c4c1048f139a14b24e8e7c5bd0d7"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=850026494310",
+ "lookup_status": "ok_offers",
+ "upc": "850026494310",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:38:10+00:00"
+}

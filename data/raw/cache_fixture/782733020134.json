@@ -1,0 +1,51 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Tasty Bite Organic Coconut Squash Dal 10 Oz (Case Of 6)",
+ "offers": [
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$45.62",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/782733020134"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$47.55",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/782733020134"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$45.52",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/782733020134"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$48.61",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/782733020134"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$45.41",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/782733020134"
+  }
+ ],
+ "http_status": 200,
+ "upc": "782733020134",
+ "source_url": "fixture://782733020134",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

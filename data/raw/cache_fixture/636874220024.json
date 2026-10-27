@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "EO Products Everyone Soap For Kids Orange Squeeze 32 OZ",
+ "offers": [
+  {
+   "store_raw": "Target",
+   "price_raw": "$16.95",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/636874220024"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$14.85",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/636874220024"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$17.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/636874220024"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$17.28",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/636874220024"
+  }
+ ],
+ "http_status": 200,
+ "upc": "636874220024",
+ "source_url": "fixture://636874220024",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

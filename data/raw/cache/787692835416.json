@@ -1,0 +1,61 @@
+{
+ "title": "PEANUT BUTTER CHOCOLATE CHIP BAKED NUTRITION COOKIE, PEANUT BUTTER CHOCOLATE CHIP",
+ "brand": "Lenny & Larry s",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "2.29",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2q253y2w2z26474u2&tid=1&seq=1793093671&plt=1bcb0e3e30e0e5b2e8f79178d4a378a3"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "34.46",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::23.35 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03x2231323y27444y2&tid=1&seq=1793093671&plt=7e28e233d0fd723cb21215d79a04aa3a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "24.57",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2t243z203x27484r2&tid=1&seq=1793093671&plt=9f5fc2712b2afe1a9e01e9ca274eafe7"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "34.45",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.49",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=z2s253z21343b4d4v2&tid=1&seq=1793093671&plt=b3fdf4877e8b7efaed2506cd13228f2f"
+  },
+  {
+   "store_raw": "CVS",
+   "price_raw": "2.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23r223w22303d4d4s2&tid=1&seq=1793093671&plt=0813581f824c3661bfdfd10c1a859a64"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "48.22",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v2z2c4d4v223&tid=1&seq=1793093671&plt=b9cab4b73cc445673222c52210f5942b"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=787692835416",
+ "lookup_status": "ok_offers",
+ "upc": "787692835416",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:34:30+00:00"
+}

@@ -1,0 +1,59 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Bobs Red Mill Whole White Popcorn  30 Oz",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$9.94",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/039978022950"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$9.69",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/039978022950"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$10.16",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/039978022950"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$9.29",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/039978022950"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a35.77",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  },
+  {
+   "store_raw": "eBay US Used",
+   "price_raw": "$4.81",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-used"
+  }
+ ],
+ "http_status": 200,
+ "upc": "039978022950",
+ "source_url": "fixture://039978022950",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

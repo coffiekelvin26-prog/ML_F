@@ -1,0 +1,45 @@
+{
+ "title": "ALOHA Chocolate Chip Cookie Dough Plant-Based Protein Bars - 14g Protein - 9.88oz/5ct",
+ "brand": "ALOHA",
+ "offers": [
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "75.35",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::7.69 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13v233v2w223e484y2&tid=1&seq=1793093847&plt=38a915f48cc1631626ce9e51a9fc56da"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "9.98",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=13v263z213536494t2&tid=1&seq=1793093847&plt=a5727711b99bd7d622ad18c7cb207f33"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "9.49",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23u2x2u2x203f494y2&tid=1&seq=1793093847&plt=62ec474d374b4b2e0b574450f71d53ed"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "129.82",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2v2v203d474v223&tid=1&seq=1793093847&plt=0f99a0e43032576865bdeff8c32ce2b6"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=842096152221",
+ "lookup_status": "ok_offers",
+ "upc": "842096152221",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:37:26+00:00"
+}

@@ -1,0 +1,85 @@
+{
+ "title": "NOW Essential Oils  Cheer Up Buttercup! Oil Blend  Uplifting Aromatherapy Scent  Blend Pure Citrus Essential Oils  Vegan  Child Resistant Cap  1-Ounce",
+ "brand": "NOW",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "8",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "3.30",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2u233y2w243a4a4&tid=1&seq=1793093616&plt=7b6d909f4fe8e522fca068e897a9013e"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "11.34",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q223z203z2d4b4&tid=1&seq=1793093616&plt=c907b8d35e94ffc895aa33c377053378"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "14.64",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p223y2x203e474&tid=1&seq=1793093616&plt=c514d538c1b61e46cd40be60008ff4a3"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "7.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o213w243y274a4&tid=1&seq=1793093616&plt=638111d88f6883a4aa58df626245aa84"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "7.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213y2z26364b4&tid=1&seq=1793093616&plt=2dd49c757fecc6dcdfb50282cdd5adeb"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "11.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u223t203z264a4u2&tid=1&seq=1793093616&plt=d046f7890735d165a887b142549c21a5"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "10.21",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s223232353a474t2&tid=1&seq=1793093616&plt=edd6c3455971ddd7085c3ca4679ade40"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "11.19",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:4.99 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x213y2y2x2a494u2&tid=1&seq=1793093616&plt=da667b187cb291a73246136ad0fee69a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "9.74",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2y233f4d4s2&tid=1&seq=1793093616&plt=c6031452f9e4f202b82e1349c1f22d0f"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=733739076045",
+ "lookup_status": "ok_offers",
+ "upc": "733739076045",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:33:35+00:00"
+}

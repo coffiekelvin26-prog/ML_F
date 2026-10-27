@@ -1,0 +1,27 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Olay Regenerist Serum Micro Sculpting",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$12.30",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/075609037696"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$10.15",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/075609037696"
+  }
+ ],
+ "http_status": 200,
+ "upc": "075609037696",
+ "source_url": "fixture://075609037696",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

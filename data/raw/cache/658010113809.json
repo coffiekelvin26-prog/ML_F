@@ -1,0 +1,109 @@
+{
+ "title": "Garden of Life Vitamin Code Vitamin B Complex  60 Capsules",
+ "brand": "Garden of Life",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "17.38",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "2.00",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p2y2y213z2a4a4s2&tid=1&seq=1793093517&plt=eb53c3d808ee2d1fd59f7a1d74115548"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "21.56",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2p26303x243a4c4v2&tid=1&seq=1793093517&plt=17cfdb4ed3aa3ffdfe7cd023ee09691f"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "30.07",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p22303y263d4d4&tid=1&seq=1793093517&plt=32fc8260e558ef22abf705706e1deb17"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "15.09",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o21323w213f464&tid=1&seq=1793093517&plt=f88d77d0e1ea157b0dc8d922668fbfb4"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "16.8",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2p213x243y264d4&tid=1&seq=1793093517&plt=d843cd2d39e3412be7cd7fda7cc4f673"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "18.42",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2w2x2x223y28444u2&tid=1&seq=1793093517&plt=aa5c02ae3e02f5003749b613f6547e48"
+  },
+  {
+   "store_raw": "DrVita.com",
+   "price_raw": "12.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "4.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2s253x24323c4c4&tid=1&seq=1793093517&plt=bdfee3fdc3059eef08a037cc941b805e"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "14.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "0",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2o2y2w21323b454w2&tid=1&seq=1793093517&plt=162132f85698b70b19486f387eba8a1f"
+  },
+  {
+   "store_raw": "BeautifiedYou.com ",
+   "price_raw": "23.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23x26303w213b4a4z2&tid=1&seq=1793093517&plt=f223ef176c91ba95891337f8c078954c"
+  },
+  {
+   "store_raw": "Professional Supplement Center",
+   "price_raw": "19.54",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x243u2w21384c4s2&tid=1&seq=1793093517&plt=832d6959da44162070e7420647aebd04"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "22.3",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:0.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x213y2x22374a4r2&tid=1&seq=1793093517&plt=a6232a44f374087d98bab78aaabafecd"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "16.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2z253f4c4q2&tid=1&seq=1793093517&plt=ac9aea05324eb3daf725aea912b4a329"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=658010113809",
+ "lookup_status": "ok_offers",
+ "upc": "658010113809",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:31:56+00:00"
+}

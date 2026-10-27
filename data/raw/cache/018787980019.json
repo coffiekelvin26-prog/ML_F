@@ -1,0 +1,117 @@
+{
+ "title": "Dr. Bronner s  Organic Hair Creme  Lavender Coconut  6 fl oz (177 ml)",
+ "brand": "Dr. Bronner s",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "7.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::5.99 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q203z23343d444&tid=1&seq=1793092561&plt=dd11ca10d5fa4eb2b2dce84865a67e21"
+  },
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "10.79",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "6.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2u233y2x203c4c4&tid=1&seq=1793092561&plt=c7001f79fe53659656952ab2d9b5feaf"
+  },
+  {
+   "store_raw": "UnbeatableSale.com",
+   "price_raw": "9.41",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "US:::6.09 USD",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2o263x2y213a4c4&tid=1&seq=1793092561&plt=7581daa73acfd14d387e2e6f51e1f228"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "8.27",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q2631323x2d474&tid=1&seq=1793092561&plt=348803dfec6cfdc42f505dc996c7a264"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "33.94",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2q2631303z2c484&tid=1&seq=1793092561&plt=41361f78df272dd346845a093b22cbb4"
+  },
+  {
+   "store_raw": "Drugstore",
+   "price_raw": "7.19",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2o21303x2x2c4d4&tid=1&seq=1793092561&plt=7faf981611b3017f23ccedc7371d2e7f"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "12.64",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2t2x2z24323b4c4w2&tid=1&seq=1793092561&plt=7be2ec620cc0f75d66d068860f0fc5fe"
+  },
+  {
+   "store_raw": "iHealthTree.com Health Store",
+   "price_raw": "7.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=y2t223z20313d494&tid=1&seq=1793092561&plt=2f46ed4e752607bb8ac1e0e92cb65f85"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "18.97",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.34",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o233u20343e4a4u2&tid=1&seq=1793092561&plt=01ed75442d8ef9816e51df51f96518cb"
+  },
+  {
+   "store_raw": "11 Main",
+   "price_raw": "11.05",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2q2532343437454w2&tid=1&seq=1793092561&plt=84f14323cdc677547050bf58e7e3e807"
+  },
+  {
+   "store_raw": "Newegg Canada",
+   "price_raw": "44.44",
+   "currency_raw": "CAD",
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2x223u233y2f444r2&tid=1&seq=1793092561&plt=e6b388a801206fd8e5254d347114fa5a"
+  },
+  {
+   "store_raw": "TakeHerb.com",
+   "price_raw": "5.62",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2q253u2w21364c4x2&tid=1&seq=1793092561&plt=32b63d294b3148e13591891da380cdca"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "26.95",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:0.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2z2v2x213d4b4z2&tid=1&seq=1793092561&plt=8ac53fae17881030e600f0aaa63bfa11"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=018787980019",
+ "lookup_status": "ok_offers",
+ "upc": "018787980019",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:16:00+00:00"
+}

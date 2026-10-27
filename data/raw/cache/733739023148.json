@@ -1,0 +1,77 @@
+{
+ "title": "SUNFLOWER LECITHIN PURE POWDER",
+ "brand": "NOW",
+ "offers": [
+  {
+   "store_raw": "Newegg.com",
+   "price_raw": "15.59",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "5.95",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=v2p213w2x253f4d4u2&tid=1&seq=1793093594&plt=aca61320a514e9bd147f74bd85198efe"
+  },
+  {
+   "store_raw": "Sears",
+   "price_raw": "15.84",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23t233t2y2z2e4a4&tid=1&seq=1793093594&plt=581a0442363e4e21fede911e0ec64675"
+  },
+  {
+   "store_raw": "Rakuten(Buy.com)",
+   "price_raw": "22.54",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2p2x2y20363b454y2&tid=1&seq=1793093594&plt=279a4d6d8be6da6ea4252577b47d1b5f"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "13.28",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2x2v2w223b4d4x2&tid=1&seq=1793093594&plt=1bcbe108a29c063b9077020e5ebe0a73"
+  },
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "20.89",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "Free Shipping",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2u2132303538444z2&tid=1&seq=1793093594&plt=0fd6c3aa0654125e703f2b1d771e9a4d"
+  },
+  {
+   "store_raw": "Jet.com",
+   "price_raw": "12.94",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=w2s223234353f444z2&tid=1&seq=1793093594&plt=fee7642e807cd9246a2e04a0b7879291"
+  },
+  {
+   "store_raw": "OnBuy.com",
+   "price_raw": "30.09",
+   "currency_raw": "GBP",
+   "condition_raw": "New",
+   "shipping_raw": "GB:Mainland UK:Standard:0.00 GBP",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=x2x2z2v2031384d4x2&tid=1&seq=1793093594&plt=8efae10f46e3cc301869bdaae3498210"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "20.23",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=03u2z2z2y2439474z2&tid=1&seq=1793093594&plt=232e60772f5b36b271ee9045d9ef3bf3"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=733739023148",
+ "lookup_status": "ok_offers",
+ "upc": "733739023148",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:33:13+00:00"
+}

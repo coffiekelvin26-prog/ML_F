@@ -1,0 +1,37 @@
+{
+ "title": "California Naturals Super Moisture Conditioner - 16.5 fl oz",
+ "brand": "California Naturals",
+ "offers": [
+  {
+   "store_raw": "Wal-Mart.com",
+   "price_raw": "18.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "4.99",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o2x2y233x2f454q2z2&tid=1&seq=1793093935&plt=ce141adce33382053d6cf160b160e2bd"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "9.99",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=23w24313336374a4r2&tid=1&seq=1793093935&plt=0a4ad463808dbdf6e25c186678b36a2a"
+  },
+  {
+   "store_raw": "HerbsPro",
+   "price_raw": "9.23",
+   "currency_raw": null,
+   "condition_raw": "New",
+   "shipping_raw": "",
+   "link": "https://www.upcitemdb.com/norob/alink/?id=u2o213w2x2x264b4t2y2&tid=1&seq=1793093935&plt=119ae21d69fbf730a1bc70701eea01e5"
+  }
+ ],
+ "structure": "offers_table",
+ "http_status": 200,
+ "source_url": "https://api.upcitemdb.com/prod/trial/lookup?upc=850056288293",
+ "lookup_status": "ok_offers",
+ "upc": "850056288293",
+ "source_mode": "api",
+ "collected_at": "2026-10-27T09:38:54+00:00"
+}

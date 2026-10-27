@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Jarrow Formulas Acetyl L-Carnitine 60 Caps",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$32.35",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/790011150374"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$28.22",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/790011150374"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$29.83",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/790011150374"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a316.98",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "790011150374",
+ "source_url": "fixture://790011150374",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

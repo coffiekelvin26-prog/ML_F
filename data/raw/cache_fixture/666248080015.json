@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Herbatint Haircolor Application Kit 1 EA(Case Of 4)",
+ "offers": [
+  {
+   "store_raw": "eBay",
+   "price_raw": "$35.39",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/666248080015"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$39.42",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/666248080015"
+  },
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$34.08",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/666248080015"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$35.71",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/666248080015"
+  }
+ ],
+ "http_status": 200,
+ "upc": "666248080015",
+ "source_url": "fixture://666248080015",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

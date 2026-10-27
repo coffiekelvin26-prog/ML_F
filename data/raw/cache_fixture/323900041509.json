@@ -1,0 +1,27 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Vicks Sinex Saline Ultra Fine Nasal Mist Spray",
+ "offers": [
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$11.52",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/323900041509"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a35.84",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "323900041509",
+ "source_url": "fixture://323900041509",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

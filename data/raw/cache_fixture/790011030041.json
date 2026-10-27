@@ -1,0 +1,35 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Jarrow Formulas Saccharomyces Boulardii Plus MOS 90 Caps",
+ "offers": [
+  {
+   "store_raw": "eBay",
+   "price_raw": "$16.44",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/790011030041"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$17.61",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/790011030041"
+  },
+  {
+   "store_raw": "Vitacost",
+   "price_raw": "$17.90",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/vitacost/790011030041"
+  }
+ ],
+ "http_status": 200,
+ "upc": "790011030041",
+ "source_url": "fixture://790011030041",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

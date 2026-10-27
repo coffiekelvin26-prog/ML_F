@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Aceso Keto Krispi Nougat Protein Bar 1.76 Oz(Case Of 12)",
+ "offers": [
+  {
+   "store_raw": "iHerb",
+   "price_raw": "$76.06",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/iherb/850009682345"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$84.17",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/850009682345"
+  },
+  {
+   "store_raw": "Kroger",
+   "price_raw": "$75.39",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/kroger/850009682345"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$84.56",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/850009682345"
+  }
+ ],
+ "http_status": 200,
+ "upc": "850009682345",
+ "source_url": "fixture://850009682345",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

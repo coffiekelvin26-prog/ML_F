@@ -1,0 +1,43 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Nature's Way Umcka Cold Relief Hot Drink 12 Packets / Lemon Citrus Plus Honey Lemon",
+ "offers": [
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$12.58",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/033674106013"
+  },
+  {
+   "store_raw": "Target",
+   "price_raw": "$11.52",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/033674106013"
+  },
+  {
+   "store_raw": "Walmart",
+   "price_raw": "$12.51",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart/033674106013"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$13.04",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/033674106013"
+  }
+ ],
+ "http_status": 200,
+ "upc": "033674106013",
+ "source_url": "fixture://033674106013",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}

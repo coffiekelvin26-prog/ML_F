@@ -1,0 +1,59 @@
+{
+ "lookup_status": "ok_offers",
+ "title": "Acure Day Cream 1.7 Oz",
+ "offers": [
+  {
+   "store_raw": "Target",
+   "price_raw": "$10.66",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/target/854049002088"
+  },
+  {
+   "store_raw": "eBay",
+   "price_raw": "$8.69",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay/854049002088"
+  },
+  {
+   "store_raw": "Walmart Marketplace",
+   "price_raw": "$11.19",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walmart-marketplace/854049002088"
+  },
+  {
+   "store_raw": "Walgreens",
+   "price_raw": "$10.17",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/walgreens/854049002088"
+  },
+  {
+   "store_raw": "Amazon",
+   "price_raw": "$9.18",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/amazon/854049002088"
+  },
+  {
+   "store_raw": "eBay UK Used",
+   "price_raw": "\u00a35.92",
+   "currency_raw": null,
+   "condition_raw": null,
+   "shipping_raw": null,
+   "link": "https://example.invalid/ebay-uk"
+  }
+ ],
+ "http_status": 200,
+ "upc": "854049002088",
+ "source_url": "fixture://854049002088",
+ "source_mode": "fixture_synthetic",
+ "collected_at": "2000-01-01T00:00:00+00:00"
+}
